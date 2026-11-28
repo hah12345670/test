@@ -21,7 +21,10 @@ document.writeln("		<font face=\'微软雅黑\' style=\"font-size: 14pt\">");
 document.writeln("330期王者六肖【<span style=\'background-color: #FFFF00\'>蛇</span>鼠虎兔鸡猴】√<br>");
 document.writeln("331期王者六肖【鸡羊牛龙虎猪】×<br>");
 
-document.writeln("332期王者六肖【龙鸡牛猴猪羊】√<br>");
+document.writeln("332期王者六肖【龙鸡牛猴猪羊】×<br>");
+document.writeln("333期王者六肖【龙猴牛虎马猪】√<br>");
+
+
 
 document.writeln("		");
 document.writeln("		<br></font>	");
@@ -76,8 +79,8 @@ document.writeln("327-328期￥虎蛇鸡龙鼠马羊￥000期√<br>");
 document.writeln("329-330期￥牛兔蛇鸡<span style=\'background-color: #FFFF00\'>猪</span>鼠马￥329期√<br>");
 document.writeln("330-331期￥羊龙虎<span style=\'background-color: #FFFF00\'>蛇</span>猪兔猴￥330期√<br>");
 document.writeln("331-332期￥狗蛇猴龙羊兔<span style=\'background-color: #FFFF00\'>马</span>￥331期√<br>");
-document.writeln("332-333期￥龙马鼠牛蛇猴猪￥000期√<br>");
-
+document.writeln("332-333期￥龙<span style=\'background-color: #FFFF00\'>马</span>鼠牛蛇猴猪￥332期√<br>");
+document.writeln("333-334期￥鼠马虎猴猪龙蛇￥000期√<br>");
 
 
 document.writeln("		<br></font>	");
@@ -125,7 +128,10 @@ document.writeln("328期【<span style=\'background-color: #FFFF00\'>家禽</spa
 document.writeln("329期【家禽：牛<span style=\'background-color: #FFFF00\'>猪</span>狗羊】开猪44√<br>");
 document.writeln("330期【家禽：鸡猪马狗】开蛇26×<br>");
 document.writeln("331期【<span style=\'background-color: #FFFF00\'>家禽</span>：羊鸡猪狗】开马13√<br>");
-document.writeln("332期【家禽：马猪狗鸡】开？00√<br>");
+document.writeln("332期【<span style=\'background-color: #FFFF00\'>家禽</span>：<span style=\'background-color: #FFFF00\'>马</span>猪狗鸡】开马13√<br>");
+document.writeln("333期【野兽：蛇虎猴兔】开？00√<br>");
+
+
 
 
 document.writeln("		<br></font>	");
@@ -156,8 +162,8 @@ document.writeln("328期【猪龙马猴虎鼠蛇兔<span style=\'background-colo
 document.writeln("329期【猴<span style=\'background-color: #FFFF00\'>猪</span>龙蛇狗鼠马兔虎】开猪44√<br>");
 document.writeln("330期【虎鼠猪羊<span style=\'background-color: #FFFF00\'>蛇</span>龙猴鸡马】开蛇26√<br>");
 document.writeln("331期【牛羊虎猴鸡鼠龙猪兔】开马13×<br>");
-document.writeln("332期【兔马鼠牛鸡龙猴羊狗】开？00√<br>");
-
+document.writeln("332期【兔<span style=\'background-color: #FFFF00\'>马</span>鼠牛鸡龙猴羊狗】开马13√<br>");
+document.writeln("333期【鼠羊猴兔龙狗鸡猪牛】开？00√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");

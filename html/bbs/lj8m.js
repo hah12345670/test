@@ -55,7 +55,10 @@ document.writeln("");
 
 
 document.writeln("");
-document.writeln("332期<font color=\"#FF00FF\">前后生肖</font> <font color=\"#6600CC\">（前肖）</font>开:？00中 <font color=\"#FF0000\">长期跟踪</font><br>");
+document.writeln("333期<font color=\"#FF00FF\">前后生肖</font> <font color=\"#6600CC\">（后肖）</font>开:？00中 <font color=\"#FF0000\">长期跟踪</font><br>");
+document.writeln("");
+document.writeln("");
+document.writeln("332期<font color=\"#FF00FF\">前后生肖</font> <font color=\"#6600CC\">（前肖）</font>开:马13错 <font color=\"#FF0000\">长期跟踪</font><br>");
 document.writeln("");
 document.writeln("");
 document.writeln("331期<font color=\"#FF00FF\">前后生肖</font> <font color=\"#6600CC\">（后肖）</font>开:马13中 <font color=\"#FF0000\">长期跟踪</font><br>");

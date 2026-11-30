@@ -44,7 +44,9 @@ document.writeln("330期单双【单数+牛羊】<font color=\"#FF0000\">×</fon
 document.writeln("331期单双【<span style=\'background-color: #FFFF00\'>单数</span>+蛇兔】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("332期单双【<span style=\'background-color: #FFFF00\'>单数</span>+兔牛】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("333期单双【<span style=\'background-color: #FFFF00\'>单数</span>+蛇羊】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("334期单双【双数+马狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("334期单双【<span style=\'background-color: #FFFF00\'>双数</span>+马狗】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("335期单双【单数+猪鸡】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -72,8 +74,9 @@ document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
 
+document.writeln("335期家野【家禽+龙虎】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("334期家野【家禽+兔猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("334期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+兔猴】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("333期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+马羊】<font color=\"#FF0000\">√</font><br>	");
 
@@ -133,7 +136,9 @@ document.writeln("331期天地【<span style=\'background-color: #FFFF00\'>天�
 
 document.writeln("332期天地【地肖+猴龙】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("333期天地【天肖+蛇虎】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("334期天地【地肖+牛猪】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("334期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+牛猪】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("335期天地【天肖+羊蛇】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("");
 document.writeln("	");
@@ -169,7 +174,8 @@ document.writeln("331期前后【前肖+<span style=\'background-color: #FFFF00\
 
 document.writeln("332期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+虎龙】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("333期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+羊鸡】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("334期前后【前肖+猪狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("334期前后【前肖+猪狗】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("335期前后【后肖+虎龙】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("	<br>");
 document.writeln("</span>");

@@ -54,7 +54,7 @@ document.writeln("");
 document.writeln("");
 document.writeln("");
 document.writeln("");
-document.writeln("336期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【62617.com高手榜查看】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("336期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【书琴画】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
 document.writeln("");
 document.writeln("");
 document.writeln("335期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【<span style=\'background-color: #FFFF00\'>琴</span>画棋】</font>开:<font color=\"#FF00FF\">鸡22</font>准<br>");

@@ -53,7 +53,11 @@ document.writeln("<font color=\"#FF0000\">前面撤掉的资料请到62617.com�
 document.writeln("");
 document.writeln("");
 document.writeln("");
-document.writeln("335期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【琴画棋】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("");
+document.writeln("336期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【62617.com高手榜查看】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("");
+document.writeln("");
+document.writeln("335期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【<span style=\'background-color: #FFFF00\'>琴</span>画棋】</font>开:<font color=\"#FF00FF\">鸡22</font>准<br>");
 document.writeln("");
 document.writeln("");
 document.writeln("334期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【琴书<span style=\'background-color: #FFFF00\'>画</span>】</font>开:<font color=\"#FF00FF\">羊24</font>准<br>");

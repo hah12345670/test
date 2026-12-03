@@ -21,7 +21,9 @@ document.writeln("		<font face=\'微软雅黑\' style=\"font-size: 14pt\">");
 document.writeln("334期王者六肖【龙牛猪鸡蛇<span style=\'background-color: #FFFF00\'>羊</span>】√<br>");
 document.writeln("335期王者六肖【<span style=\'background-color: #FFFF00\'>鸡</span>狗牛马鼠蛇】√<br>");
 document.writeln("336期王者六肖【狗马羊兔牛猴】×<br>");
-document.writeln("337期王者六肖【马猪蛇兔龙虎】√<br>");
+document.writeln("337期王者六肖【马猪<span style=\'background-color: #FFFF00\'>蛇</span>兔龙虎】√<br>");
+document.writeln("338期王者六肖【蛇猴虎鸡龙牛】√<br>");
+
 
 
 
@@ -135,8 +137,8 @@ document.writeln("333期【<span style=\'background-color: #FFFF00\'>野兽</spa
 document.writeln("334期【<span style=\'background-color: #FFFF00\'>家禽</span>：牛<span style=\'background-color: #FFFF00\'>羊</span>马猪】开羊24√<br>");
 document.writeln("335期【野兽：虎龙蛇猴】开鸡22×<br>");
 document.writeln("336期【家禽：牛羊马猪】开蛇02×<br>");
-document.writeln("337期【野兽：蛇虎兔猴】开？00√<br>");
-
+document.writeln("337期【<span style=\'background-color: #FFFF00\'>野兽</span>：<span style=\'background-color: #FFFF00\'>蛇</span>虎兔猴】开蛇02√<br>");
+document.writeln("338期【家禽：牛羊马猪】开？00√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");
@@ -171,8 +173,8 @@ document.writeln("333期【<span style=\'background-color: #FFFF00\'>鼠</span>�
 document.writeln("334期【猪鸡猴<span style=\'background-color: #FFFF00\'>羊</span>狗马虎牛鼠】开羊24√<br>");
 document.writeln("335期【虎牛狗龙<span style=\'background-color: #FFFF00\'>鸡</span>猴羊兔鼠】开鸡22√<br>");
 document.writeln("336期【羊狗鼠牛虎猪马兔龙】开蛇02×<br>");
-document.writeln("337期【猴马猪虎龙牛兔狗羊】开？00√<br>");
-
+document.writeln("337期【猴马猪虎龙牛兔狗羊】开蛇02×<br>");
+document.writeln("338期【马猪鼠蛇鸡龙牛猴羊】开？00√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");

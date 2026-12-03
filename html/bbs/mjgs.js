@@ -48,7 +48,8 @@ document.writeln("334期单双【<span style=\'background-color: #FFFF00\'>双�
 
 document.writeln("335期单双【单数+猪<span style=\'background-color: #FFFF00\'>鸡</span>】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("336期单双【单数+鸡羊】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("337期单双【双数+狗猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("337期单双【<span style=\'background-color: #FFFF00\'>双数</span>+狗猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("338期单双【单数+蛇牛】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -74,8 +75,9 @@ document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
+document.writeln("338期家野【家禽+蛇兔】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("337期家野【家禽+兔蛇】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("337期家野【家禽+兔<span style=\'background-color: #FFFF00\'>蛇</span>】<font color=\"#FF0000\">√</font><br>	");
 
 
 document.writeln("336期家野【家禽+<span style=\'background-color: #FFFF00\'>蛇</span>羊】<font color=\"#FF0000\">√</font><br>	");
@@ -119,7 +121,8 @@ document.writeln("	<span style=\'font-size: 13pt\'>");
 
 
 document.writeln("336期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+猴龙】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("337期天地【地肖+马兔】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("337期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+马兔】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("338期天地【天肖+蛇羊】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -162,7 +165,8 @@ document.writeln("334期前后【前肖+猪狗】<font color=\"#FF0000\">×</fon
 document.writeln("335期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+虎龙】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("336期前后【后肖+龙虎】<font color=\"#FF0000\">×</font><br>	");
 
-document.writeln("337期前后【前肖+狗鸡】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("337期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+狗鸡】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("338期前后【后肖+虎蛇】<font color=\"#FF0000\">√</font><br>	");
 
 
 

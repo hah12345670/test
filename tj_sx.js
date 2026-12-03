@@ -1,54 +1,54 @@
 let currentSystemConfig = {
     "knownDataGroups": [
         [
-            2,
-            4,
-            5,
-            7,
-            9
+            1,
+            3,
+            6
         ],
         [
+            10,
             12,
             13,
             14,
             15,
-            16,
-            18,
+            17,
             19
         ],
         [
-            22,
+            21,
             24,
-            27,
-            29
+            26,
+            28
         ],
         [
-            33,
+            31,
+            35,
             36,
-            37
+            39
         ],
         [
-            42,
-            43,
+            40,
+            41,
+            44,
             45,
-            46,
-            48
+            47
         ],
         [
-            50,
-            51,
             52,
-            55,
+            54,
+            57,
             59
         ],
         [
             62,
-            66,
-            68
+            65,
+            67
         ],
         [
+            70,
             72,
-            75,
+            73,
+            76,
             79
         ],
         [
@@ -70,21 +70,21 @@ let currentSystemConfig = {
                         3,
                         4
                     ],
-                    "threshold": 1.2
+                    "threshold": 1.12
                 },
                 {
                     "pattern": [
+                        2,
                         3
                     ],
-                    "threshold": 0.6
+                    "threshold": 0.68
                 },
                 {
                     "pattern": [
-                        3,
                         4,
                         5
                     ],
-                    "threshold": 1.08
+                    "threshold": 1.0
                 }
             ]
         },
@@ -98,10 +98,9 @@ let currentSystemConfig = {
                 {
                     "pattern": [
                         3,
-                        4,
-                        5
+                        4
                     ],
-                    "threshold": 1.52
+                    "threshold": 1.28
                 },
                 {
                     "pattern": [
@@ -109,7 +108,7 @@ let currentSystemConfig = {
                         7,
                         8
                     ],
-                    "threshold": 1.5
+                    "threshold": 1.2
                 }
             ]
         },
@@ -127,14 +126,14 @@ let currentSystemConfig = {
                         5,
                         6
                     ],
-                    "threshold": 1.5
+                    "threshold": 1.56
                 },
                 {
                     "pattern": [
                         3,
                         4
                     ],
-                    "threshold": 0.8
+                    "threshold": 0.84
                 },
                 {
                     "pattern": [
@@ -157,7 +156,7 @@ let currentSystemConfig = {
                         2,
                         3
                     ],
-                    "threshold": 0.92
+                    "threshold": 0.8
                 },
                 {
                     "pattern": [
@@ -165,7 +164,7 @@ let currentSystemConfig = {
                         8,
                         9
                     ],
-                    "threshold": 1.44
+                    "threshold": 1.38
                 }
             ]
         },
@@ -183,7 +182,7 @@ let currentSystemConfig = {
                         2,
                         3
                     ],
-                    "threshold": 0.8
+                    "threshold": 0.9
                 },
                 {
                     "pattern": [
@@ -206,7 +205,7 @@ let currentSystemConfig = {
                         3,
                         4
                     ],
-                    "threshold": 1.04
+                    "threshold": 1.0
                 }
             ]
         }

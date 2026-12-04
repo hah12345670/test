@@ -50,6 +50,8 @@ document.writeln("335期单双【单数+猪<span style=\'background-color: #FFFF
 document.writeln("336期单双【单数+鸡羊】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("337期单双【<span style=\'background-color: #FFFF00\'>双数</span>+狗猴】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("338期单双【单数+蛇牛】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("339期单双【单数+猪羊】<font color=\"#FF0000\">√</font><br>	");
+
 
 
 
@@ -74,6 +76,11 @@ document.writeln("<font color=\'#FF0000\' style=\"font-size: 16pt\">【稳中家
 document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
+
+
+
+
+document.writeln("339期家野【野兽+狗马】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("338期家野【家禽+蛇兔】<font color=\"#FF0000\">√</font><br>	");
 
@@ -123,6 +130,7 @@ document.writeln("	<span style=\'font-size: 13pt\'>");
 document.writeln("336期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+猴龙】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("337期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+马兔】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("338期天地【天肖+蛇羊】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("339期天地【天肖+虎羊】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -167,6 +175,8 @@ document.writeln("336期前后【后肖+龙虎】<font color=\"#FF0000\">×</fon
 
 document.writeln("337期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+狗鸡】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("338期前后【后肖+虎蛇】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("339期前后【后肖+鼠牛】<font color=\"#FF0000\">√</font><br>	");
+
 
 
 

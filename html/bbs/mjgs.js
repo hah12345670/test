@@ -50,7 +50,8 @@ document.writeln("335期单双【单数+猪<span style=\'background-color: #FFFF
 document.writeln("336期单双【单数+鸡羊】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("337期单双【<span style=\'background-color: #FFFF00\'>双数</span>+狗猴】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("338期单双【单数+蛇<span style=\'background-color: #FFFF00\'>牛</span>】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("339期单双【单数+猪羊】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("339期单双【单数+猪羊】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("340期单双【双数+龙虎】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -78,7 +79,9 @@ document.writeln("");
 
 
 
-document.writeln("339期家野【野兽+狗马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("340期家野【野兽+马羊】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("339期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+狗马】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("338期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+蛇兔】<font color=\"#FF0000\">√</font><br>	");
 
@@ -128,8 +131,9 @@ document.writeln("	<span style=\'font-size: 13pt\'>");
 document.writeln("336期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+猴龙】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("337期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+马兔】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("338期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇羊】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("339期天地【天肖+虎羊】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("339期天地【天肖+虎羊】<font color=\"#FF0000\">×</font><br>	");
 
+document.writeln("340期天地【地肖+猪马】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -150,30 +154,7 @@ document.writeln("	<span style=\'font-size: 13pt\'>");
 document.writeln("");
 
 
-
-document.writeln("320期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+牛鼠】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("321期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+羊猴】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("322期前后【后肖+<span style=\'background-color: #FFFF00\'>鼠</span>虎】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("323期前后【前肖+鸡猪】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("324期前后【后肖+<span style=\'background-color: #FFFF00\'>鼠</span>兔】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("325期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+猪狗】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("326期前后【前肖+<span style=\'background-color: #FFFF00\'>猴</span>猪】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("327期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+龙蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("328期前后【后肖+蛇鼠】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("329期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+蛇龙】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("330期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+狗鸡】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("331期前后【前肖+<span style=\'background-color: #FFFF00\'>马</span>猪】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("332期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+虎龙】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("333期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+羊鸡】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("334期前后【前肖+猪狗】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("335期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+虎龙】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("336期前后【后肖+龙虎】<font color=\"#FF0000\">×</font><br>	");
-
-document.writeln("337期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+狗鸡】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("338期前后【后肖+虎蛇】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("339期前后【后肖+鼠牛】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("340期前后【后肖+虎鼠】<font color=\"#FF0000\">√</font><br>	");
 
 
 

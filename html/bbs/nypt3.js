@@ -20,7 +20,13 @@ document.writeln("  <tbody>");
 
 document.writeln("<tr>");
 document.writeln("<td align=\'center\' height=40 class=\'stylelxz\'><strong>");
-document.writeln("<font size=\"4\" face=\"微软雅黑\">339期平特3.码<font color=\"#008000\">【蛇14.26.38】</font>开:00准</font></strong>");
+document.writeln("<font size=\"4\" face=\"微软雅黑\">340期平特3.码<font color=\"#008000\">【猴11.23.35】</font>开:00准</font></strong>");
+document.writeln("</td>");
+document.writeln("</tr>	");
+
+document.writeln("<tr>");
+document.writeln("<td align=\'center\' height=40 class=\'stylelxz\'><strong>");
+document.writeln("<font size=\"4\" face=\"微软雅黑\">339期平特3.码<font color=\"#008000\">【蛇14.26.38】</font>开:14准</font></strong>");
 document.writeln("</td>");
 document.writeln("</tr>	");
 

@@ -34,12 +34,32 @@ document.writeln("		<font size=\"5\">（余生有钱）推荐一肖三码</font>
 document.writeln("	<div class=\'bizhong333-box\'>");
 document.writeln("    	<div class=\'bizhong333-l\' style=\"background-color: #FFFFFF\">");
 document.writeln("        	<ul>");
-document.writeln(" 	            <li><font size=\"2\">340期必中18码：</font><font color=\'#FF0000\' size=\'2\'>03.15.39.05.17.29.13.25.37.08.20.32.14.26.38.12.24.48</font></li>");
-document.writeln("            	<li>340期必中⑨码：<font color=\'#FF0000\' style=\"font-size: 14pt\">03.15.39.05.17.29.13.25.37</font></li>");
-document.writeln("            	<li>340期必中①肖：<font color=\'#FF0000\' size=\'5\'>（龙-03.15.39）</font></li>");
-document.writeln("            	<li>340期必中③肖：<font color=\'#FF0000\' size=\'4\'>龙虎马</font></li>");
-document.writeln("            	<li>340期必中⑥肖：<font color=\'#FF0000\' size=\'4\'>龙虎马猪蛇羊</font></li>");
-document.writeln("            	<li>340期必中⑧肖：<font color=\'#FF0000\' size=\'4\'>龙虎马猪蛇羊鼠鸡</font></li>");
+document.writeln(" 	            <li><font size=\"2\">341期必中18码：</font><font color=\'#FF0000\' size=\'2\'>05.29.41.13.37.49.03.15.39.10.22.34.09.33.45.04.16.28</font></li>");
+document.writeln("            	<li>341期必中⑨码：<font color=\'#FF0000\' style=\"font-size: 14pt\">05.29.41.13.37.49.03.15.39</font></li>");
+document.writeln("            	<li>341期必中①肖：<font color=\'#FF0000\' size=\'5\'>（虎-05.29.41）</font></li>");
+document.writeln("            	<li>341期必中③肖：<font color=\'#FF0000\' size=\'4\'>虎马龙</font></li>");
+document.writeln("            	<li>341期必中⑥肖：<font color=\'#FF0000\' size=\'4\'>虎马龙鸡狗兔</font></li>");
+document.writeln("            	<li>341期必中⑧肖：<font color=\'#FF0000\' size=\'4\'>虎马龙鸡狗兔猪猴</font></li>");
+document.writeln(" </ul>");
+document.writeln("        </div>");
+document.writeln("        </div>");
+document.writeln("");
+document.writeln("</div>");
+document.writeln("<!--必中每期开始-->");
+
+
+document.writeln("<!--必中每期开始-->");
+document.writeln("<div class=\'bizhong333\'>");
+document.writeln("	<div class=\'bizhong333-tit\'>");
+document.writeln("		<font size=\"5\">（余生有钱）推荐一肖三码</font></div>");
+document.writeln("	<div class=\'bizhong333-box\'>");
+document.writeln("    	<div class=\'bizhong333-l\' style=\"background-color: #FFFFFF\">");
+document.writeln("        	<ul>");
+
+document.writeln("            	<li>340期必中①肖：<font color=\'#FF0000\' size=\'5\'>（<span style=\'background-color: #FFFF00\'>龙</span>-03.15.39）</font></li>");
+document.writeln("            	<li>340期必中③肖：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>龙</span>虎马</font></li>");
+document.writeln("            	<li>340期必中⑥肖：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>龙</span>虎马猪蛇羊</font></li>");
+document.writeln("            	<li>340期必中⑧肖：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>龙</span>虎马猪蛇羊鼠鸡</font></li>");
 document.writeln(" </ul>");
 document.writeln("        </div>");
 document.writeln("        </div>");
@@ -125,112 +145,6 @@ document.writeln("        </div>");
 document.writeln("");
 document.writeln("</div>");
 document.writeln("<!--必中每期开始-->");
-
-
-
-document.writeln("<!--必中每期开始-->");
-document.writeln("<div class=\'bizhong333\'>");
-document.writeln("	<div class=\'bizhong333-tit\'>");
-document.writeln("		<font size=\"5\">（余生有钱）推荐一肖三码</font></div>");
-document.writeln("	<div class=\'bizhong333-box\'>");
-document.writeln("    	<div class=\'bizhong333-l\' style=\"background-color: #FFFFFF\">");
-document.writeln("        	<ul>");
-document.writeln(" 	            <li><font size=\"2\">332期必中18码：</font><font color=\'#FF0000\' size=\'2\'><span style=\'background-color: #FFFF00\'>13</span>.25.49.10.22.34.05.29.41.06.18.30.03.15.27.11.23.47</font></li>");
-document.writeln("            	<li>332期必中⑨码：<font color=\'#FF0000\' style=\"font-size: 14pt\"><span style=\'background-color: #FFFF00\'>13</span>.25.49.10.22.34.05.29.41</font></li>");
-document.writeln("            	<li>332期必中①肖：<font color=\'#FF0000\' size=\'5\'>（<span style=\'background-color: #FFFF00\'>马</span>-<span style=\'background-color: #FFFF00\'>13</span>.25.49）</font></li>");
-document.writeln("            	<li>332期必中③肖：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>马</span>鸡虎</font></li>");
-document.writeln("            	<li>332期必中⑥肖：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>马</span>鸡虎牛龙猴</font></li>");
-document.writeln("            	<li>332期必中⑧肖：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>马</span>鸡虎牛龙猴猪羊</font></li>");
-document.writeln(" </ul>");
-document.writeln("        </div>");
-document.writeln("        </div>");
-document.writeln("");
-document.writeln("</div>");
-document.writeln("<!--必中每期开始-->");
-
-
-
-document.writeln("<!--必中每期开始-->");
-document.writeln("<div class=\'bizhong333\'>");
-document.writeln("	<div class=\'bizhong333-tit\'>");
-document.writeln("		<font size=\"5\">（余生有钱）推荐一肖三码</font></div>");
-document.writeln("	<div class=\'bizhong333-box\'>");
-document.writeln("    	<div class=\'bizhong333-l\' style=\"background-color: #FFFFFF\">");
-document.writeln("        	<ul>");
-document.writeln(" 	            <li><font size=\"2\">331期必中18码：</font><font color=\'#FF0000\' size=\'2\'>05.17.29.04.16.28.12.36.48.01.<span style=\'background-color: #FFFF00\'>13</span>.25.10.22.34.07.31.43</font></li>");
-
-document.writeln("            	<li>331期必中⑥肖：<font color=\'#FF0000\' size=\'4\'>虎兔羊<span style=\'background-color: #FFFF00\'>马</span>鸡鼠</font></li>");
-document.writeln("            	<li>331期必中⑧肖：<font color=\'#FF0000\' size=\'4\'>虎兔羊<span style=\'background-color: #FFFF00\'>马</span>鸡鼠龙牛</font></li>");
-document.writeln(" </ul>");
-document.writeln("        </div>");
-document.writeln("        </div>");
-document.writeln("");
-document.writeln("</div>");
-document.writeln("<!--必中每期开始-->");
-
-
-document.writeln("<!--必中每期开始-->");
-document.writeln("<div class=\'bizhong333\'>");
-document.writeln("	<div class=\'bizhong333-tit\'>");
-document.writeln("		<font size=\"5\">（余生有钱）推荐一肖三码</font></div>");
-document.writeln("	<div class=\'bizhong333-box\'>");
-document.writeln("    	<div class=\'bizhong333-l\' style=\"background-color: #FFFFFF\">");
-document.writeln("        	<ul>");
-document.writeln(" 	            <li><font size=\"2\">330期必中18码：</font><font color=\'#FF0000\' size=\'2\'>07.31.43.12.36.48.02.14.<span style=\'background-color: #FFFF00\'>26</span>.10.22.34.05.29.41.08.20.32</font></li>");
-document.writeln("            	<li>330期必中⑨码：<font color=\'#FF0000\' style=\"font-size: 14pt\">07.31.43.12.36.48.02.14.<span style=\'background-color: #FFFF00\'>26</span></font></li>");
-document.writeln("            	<li>330期必中①肖：<font color=\'#FF0000\' size=\'5\'>（鼠-07.31.43）</font></li>");
-document.writeln("            	<li>330期必中③肖：<font color=\'#FF0000\' size=\'4\'>鼠羊<span style=\'background-color: #FFFF00\'>蛇</span></font></li>");
-document.writeln("            	<li>330期必中⑥肖：<font color=\'#FF0000\' size=\'4\'>鼠羊<span style=\'background-color: #FFFF00\'>蛇</span>鸡虎猪</font></li>");
-document.writeln("            	<li>330期必中⑧肖：<font color=\'#FF0000\' size=\'4\'>鼠羊<span style=\'background-color: #FFFF00\'>蛇</span>鸡虎猪兔猴</font></li>");
-document.writeln(" </ul>");
-document.writeln("        </div>");
-document.writeln("        </div>");
-document.writeln("");
-document.writeln("</div>");
-document.writeln("<!--必中每期开始-->");
-
-
-
-document.writeln("<!--必中每期开始-->");
-document.writeln("<div class=\'bizhong333\'>");
-document.writeln("	<div class=\'bizhong333-tit\'>");
-document.writeln("		<font size=\"5\">（余生有钱）推荐一肖三码</font></div>");
-document.writeln("	<div class=\'bizhong333-box\'>");
-document.writeln("    	<div class=\'bizhong333-l\' style=\"background-color: #FFFFFF\">");
-document.writeln("        	<ul>");
-document.writeln(" 	            <li><font size=\"2\">328期必中18码：</font><font color=\'#FF0000\' size=\'2\'>17.29.41.09.21.45.<span style=\'background-color: #FFFF00\'>06</span>.18.30.02.14.26.08.20.32.10.34.46</font></li>");
-document.writeln("            	<li>328期必中⑨码：<font color=\'#FF0000\' style=\"font-size: 14pt\">17.29.41.09.21.45.<span style=\'background-color: #FFFF00\'>06</span>.18.30</font></li>");
-
-document.writeln("            	<li>328期必中③肖：<font color=\'#FF0000\' size=\'4\'>虎狗<span style=\'background-color: #FFFF00\'>牛</span></font></li>");
-document.writeln("            	<li>328期必中⑥肖：<font color=\'#FF0000\' size=\'4\'>虎狗<span style=\'background-color: #FFFF00\'>牛</span>蛇猪鸡</font></li>");
-document.writeln("            	<li>328期必中⑧肖：<font color=\'#FF0000\' size=\'4\'>虎狗<span style=\'background-color: #FFFF00\'>牛</span>蛇猪鸡兔马</font></li>");
-document.writeln(" </ul>");
-document.writeln("        </div>");
-document.writeln("        </div>");
-document.writeln("");
-document.writeln("</div>");
-document.writeln("<!--必中每期开始-->");
-
-document.writeln("<!--必中每期开始-->");
-document.writeln("<div class=\'bizhong333\'>");
-document.writeln("	<div class=\'bizhong333-tit\'>");
-document.writeln("		<font size=\"5\">（余生有钱）推荐一肖三码</font></div>");
-document.writeln("	<div class=\'bizhong333-box\'>");
-document.writeln("    	<div class=\'bizhong333-l\' style=\"background-color: #FFFFFF\">");
-document.writeln("        	<ul>");
-
-document.writeln("            	<li>327期必中③肖：<font color=\'#FF0000\' size=\'4\'>虎<span style=\'background-color: #FFFF00\'>狗</span>羊</font></li>");
-document.writeln("            	<li>327期必中⑥肖：<font color=\'#FF0000\' size=\'4\'>虎<span style=\'background-color: #FFFF00\'>狗</span>羊鸡马猴</font></li>");
-document.writeln("            	<li>327期必中⑧肖：<font color=\'#FF0000\' size=\'4\'>虎<span style=\'background-color: #FFFF00\'>狗</span>羊鸡马猴龙鼠</font></li>");
-document.writeln(" </ul>");
-document.writeln("        </div>");
-document.writeln("        </div>");
-document.writeln("");
-document.writeln("</div>");
-document.writeln("<!--必中每期开始-->");
-
-
-
 
 
 

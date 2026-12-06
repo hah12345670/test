@@ -2,47 +2,48 @@ let currentSystemConfig = {
     "knownDataGroups": [
         [
             1,
+            2,
             3,
             4,
-            5,
-            8
+            7,
+            8,
+            9
         ],
         [
             10,
-            11,
-            12,
+            13,
             14,
             16,
-            18
+            17
         ],
         [
-            21,
-            25,
+            20,
+            22,
+            23,
             26,
+            27,
             29
         ],
         [
-            30,
+            32,
             33,
-            34,
-            39
+            37,
+            38
         ],
         [
-            40,
+            41,
             43,
-            44,
             45,
-            46,
             48
         ],
         [
-            50,
+            51,
             53,
-            57,
+            56,
             59
         ],
         [
-            61,
+            60,
             67
         ],
         [
@@ -70,7 +71,7 @@ let currentSystemConfig = {
                         3,
                         4
                     ],
-                    "threshold": 1.04
+                    "threshold": 1.2
                 },
                 {
                     "pattern": [
@@ -85,7 +86,7 @@ let currentSystemConfig = {
                         4,
                         5
                     ],
-                    "threshold": 1.32
+                    "threshold": 1.6
                 }
             ]
         },
@@ -102,15 +103,15 @@ let currentSystemConfig = {
                         4,
                         5
                     ],
-                    "threshold": 1.52
+                    "threshold": 1.44
                 },
                 {
                     "pattern": [
+                        5,
                         6,
-                        7,
-                        8
+                        7
                     ],
-                    "threshold": 1.4
+                    "threshold": 1.56
                 }
             ]
         },
@@ -132,17 +133,19 @@ let currentSystemConfig = {
                 },
                 {
                     "pattern": [
+                        2,
                         3,
                         4
                     ],
-                    "threshold": 0.8
+                    "threshold": 1.04
                 },
                 {
                     "pattern": [
+                        1,
                         2,
                         3
                     ],
-                    "threshold": 1.14
+                    "threshold": 0.88
                 }
             ]
         },
@@ -158,15 +161,16 @@ let currentSystemConfig = {
                         2,
                         3
                     ],
-                    "threshold": 1.04
+                    "threshold": 1.0
                 },
                 {
                     "pattern": [
+                        6,
                         7,
                         8,
                         9
                     ],
-                    "threshold": 1.72
+                    "threshold": 1.74
                 }
             ]
         },
@@ -185,7 +189,7 @@ let currentSystemConfig = {
                         3,
                         4
                     ],
-                    "threshold": 1.1
+                    "threshold": 1.2
                 },
                 {
                     "pattern": [
@@ -196,17 +200,16 @@ let currentSystemConfig = {
                 },
                 {
                     "pattern": [
-                        1,
-                        2
+                        1
                     ],
-                    "threshold": 0.64
+                    "threshold": 0.54
                 },
                 {
                     "pattern": [
                         2,
                         3
                     ],
-                    "threshold": 0.8
+                    "threshold": 0.6
                 }
             ]
         }

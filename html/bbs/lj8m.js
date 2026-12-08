@@ -54,7 +54,7 @@ document.writeln("");
 document.writeln("");
 document.writeln("");
 document.writeln("");
-document.writeln("342期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【62189.com高手榜查看】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("342期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【棋琴画】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
 document.writeln("");
 document.writeln("");
 document.writeln("341期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【<span style=\'background-color: #FFFF00\'>琴</span>书棋】</font>开:<font color=\"#FF00FF\">兔04</font>准<br>");

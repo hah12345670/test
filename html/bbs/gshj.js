@@ -25,7 +25,9 @@ document.writeln("337期王者六肖【马猪<span style=\'background-color: #FF
 document.writeln("338期王者六肖【蛇猴虎鸡龙<span style=\'background-color: #FFFF00\'>牛</span>】√<br>");
 document.writeln("339期王者六肖【狗<span style=\'background-color: #FFFF00\'>蛇</span>羊牛鼠猪】√<br>");
 document.writeln("340期王者六肖【狗<span style=\'background-color: #FFFF00\'>龙</span>马虎牛鸡】√<br>");
-document.writeln("341期王者六肖【鸡兔猴虎鼠龙】√<br>");
+document.writeln("341期王者六肖【鸡<span style=\'background-color: #FFFF00\'>兔</span>猴虎鼠龙】√<br>");
+document.writeln("342期王者六肖【龙鼠蛇虎牛狗】√<br>");
+
 
 document.writeln("		");
 document.writeln("		<br></font>	");
@@ -88,8 +90,8 @@ document.writeln("336-337期￥狗鼠羊虎鸡龙<span style=\'background-color:
 document.writeln("337-338期￥龙猪兔马狗猴羊￥000期√<br>");
 document.writeln("339-340期￥虎鸡猪猴<span style=\'background-color: #FFFF00\'>蛇</span>牛鼠￥339期√<br>");
 document.writeln("340-342期￥牛虎鸡羊狗<span style=\'background-color: #FFFF00\'>龙</span>猴￥340期√<br>");
-document.writeln("341-343期￥猴马鸡龙蛇兔虎￥000期√<br>");
-
+document.writeln("341-343期￥猴马鸡龙蛇<span style=\'background-color: #FFFF00\'>兔</span>虎￥341期√<br>");
+document.writeln("342-344期￥猴蛇兔虎龙鸡羊￥000期√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");
@@ -145,8 +147,8 @@ document.writeln("337期【<span style=\'background-color: #FFFF00\'>野兽</spa
 document.writeln("338期【<span style=\'background-color: #FFFF00\'>家禽</span>：<span style=\'background-color: #FFFF00\'>牛</span>羊马猪】开牛42√<br>");
 document.writeln("339期【<span style=\'background-color: #FFFF00\'>野兽</span>：龙<span style=\'background-color: #FFFF00\'>蛇</span>虎猴】开蛇14√<br>");
 document.writeln("340期【<span style=\'background-color: #FFFF00\'>野兽</span>：<span style=\'background-color: #FFFF00\'>龙</span>猴兔虎】开龙27√<br>");
-document.writeln("341期【家禽：马牛狗羊】开？00√<br>");
-
+document.writeln("341期【家禽：马牛狗羊】开兔04×<br>");
+document.writeln("342期【野兽：猴虎鼠兔】开？00√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");
@@ -175,8 +177,8 @@ document.writeln("338期【马猪鼠蛇鸡龙<span style=\'background-color: #FF
 document.writeln("339期【牛<span style=\'background-color: #FFFF00\'>蛇</span>猪羊狗龙猴虎兔】开蛇14√<br>");
 document.writeln("340期【鼠牛虎羊狗鸡兔蛇马】开龙27×<br>");
 
-document.writeln("341期【鼠蛇鸡兔猪虎猴羊狗】开？00√<br>");
-
+document.writeln("341期【鼠蛇鸡<span style=\'background-color: #FFFF00\'>兔</span>猪虎猴羊狗】开兔04√<br>");
+document.writeln("342期【狗蛇猪龙猴羊牛兔鸡】开？00√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");

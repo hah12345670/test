@@ -53,7 +53,8 @@ document.writeln("338期单双【单数+蛇<span style=\'background-color: #FFFF
 document.writeln("339期单双【单数+猪羊】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("340期单双【双数+<span style=\'background-color: #FFFF00\'>龙</span>虎】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("341期单双【单数+羊鸡】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("341期单双【单数+羊鸡】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("342期单双【单数+鸡牛】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -79,8 +80,9 @@ document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
+document.writeln("342期家野【家禽+蛇龙】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("341期家野【野兽+马狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("341期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+马狗】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("340期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+马羊】<font color=\"#FF0000\">√</font><br>	");
 
@@ -137,7 +139,8 @@ document.writeln("338期天地【<span style=\'background-color: #FFFF00\'>天�
 document.writeln("339期天地【天肖+虎羊】<font color=\"#FF0000\">×</font><br>	");
 
 document.writeln("340期天地【地肖+猪马】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("341期天地【天肖+蛇虎】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("341期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇虎】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("342期天地【天肖+蛇虎】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -158,7 +161,8 @@ document.writeln("	<span style=\'font-size: 13pt\'>");
 document.writeln("");
 
 
-document.writeln("341期前后【前肖+狗猪】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("341期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+狗猪】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("342期前后【前肖+猴猪】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -175,7 +179,7 @@ document.writeln("	</div>");
 document.writeln("	");
 document.writeln("			<table style=border-collapse:collapse border=0 width=100%><tbody><tr><td height=40><p style=text-align:center><font style=\'font-size: 16pt\'>");
 document.writeln("				<strong>");
-document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://zl62-28.xn--7dcaaa1ba9ds5c7fbecb.xn--gecrj9c:8443/#62131\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62131b.com</span></font></a></strong></tr></table>");
+document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://zl62-28.xn--7dcaaa1ba9ds5c7fbecb.xn--gecrj9c:8443/#62853\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62853b.com</span></font></a></strong></tr></table>");
 document.writeln("");
 document.writeln("");
 document.writeln("	");

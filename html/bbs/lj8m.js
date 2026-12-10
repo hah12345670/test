@@ -55,7 +55,7 @@ document.writeln("");
 document.writeln("");
 document.writeln("");
 document.writeln("");
-document.writeln("344期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【62853.com高手榜查看】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("344期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【棋书画】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
 document.writeln("");
 document.writeln("");
 document.writeln("343期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【琴<span style=\'background-color: #FFFF00\'>书</span>棋】</font>开:<font color=\"#FF00FF\">马01</font>准<br>");

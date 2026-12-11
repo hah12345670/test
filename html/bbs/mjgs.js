@@ -29,7 +29,8 @@ document.writeln("");
 
 
 document.writeln("343期单双【双数+<span style=\'background-color: #FFFF00\'>马</span>龙】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("344期单双【单数+羊兔】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("344期单双【<span style=\'background-color: #FFFF00\'>单数</span>+羊兔】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("345期单双【单数+羊鸡】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -57,7 +58,9 @@ document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
 
-document.writeln("344期家野【野兽+牛马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("345期家野【家禽+猴龙】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("344期家野【野兽+牛<span style=\'background-color: #FFFF00\'>马</span>】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("343期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+龙蛇】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("342期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+蛇龙】<font color=\"#FF0000\">√</font><br>	");
@@ -114,7 +117,9 @@ document.writeln("	<span style=\'font-size: 13pt\'>");
 
 
 document.writeln("343期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+狗鼠】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("344期天地【天肖+羊蛇】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("344期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+羊蛇】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("345期天地【天肖+羊鸡】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -136,7 +141,8 @@ document.writeln("");
 
 
 document.writeln("343期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+牛虎】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("344期前后【前肖+马狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("344期前后【前肖+<span style=\'background-color: #FFFF00\'>马</span>狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("345期前后【前肖+猴狗】<font color=\"#FF0000\">√</font><br>	");
 
 
 

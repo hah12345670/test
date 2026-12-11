@@ -2,6 +2,7 @@ let currentSystemConfig = {
     "knownDataGroups": [
         [
             1,
+            2,
             3,
             6,
             7
@@ -10,43 +11,43 @@ let currentSystemConfig = {
             10,
             12,
             13,
-            15,
-            17
+            14,
+            17,
+            19
         ],
         [
             20,
             23,
+            24,
             26,
-            28,
-            29
+            27
         ],
         [
-            34,
-            35
+            33
         ],
         [
+            40,
             42,
-            43,
-            45,
-            46
+            44,
+            48
         ],
         [
             50,
             52,
-            54,
-            56,
-            59
+            55,
+            57
         ],
         [
+            60,
             61,
-            68
+            66
         ],
         [
+            70,
             71,
-            72,
             73,
             75,
-            78
+            77
         ],
         [
             80
@@ -63,10 +64,10 @@ let currentSystemConfig = {
             "options": [
                 {
                     "pattern": [
-                        3,
-                        4
+                        2,
+                        3
                     ],
-                    "threshold": 1.0
+                    "threshold": 0.96
                 },
                 {
                     "pattern": [
@@ -74,16 +75,15 @@ let currentSystemConfig = {
                         3,
                         4
                     ],
-                    "threshold": 1.24
+                    "threshold": 1.14
                 },
                 {
                     "pattern": [
                         2,
                         3,
-                        4,
-                        5
+                        4
                     ],
-                    "threshold": 1.52
+                    "threshold": 1.8
                 }
             ]
         },
@@ -96,10 +96,11 @@ let currentSystemConfig = {
             "options": [
                 {
                     "pattern": [
+                        3,
                         4,
                         5
                     ],
-                    "threshold": 1.1
+                    "threshold": 1.4
                 },
                 {
                     "pattern": [
@@ -107,7 +108,7 @@ let currentSystemConfig = {
                         5,
                         6
                     ],
-                    "threshold": 1.8
+                    "threshold": 1.68
                 }
             ]
         },
@@ -125,20 +126,19 @@ let currentSystemConfig = {
                         5,
                         6
                     ],
-                    "threshold": 1.7
-                },
-                {
-                    "pattern": [
-                        2,
-                        3
-                    ],
-                    "threshold": 0.74
+                    "threshold": 1.64
                 },
                 {
                     "pattern": [
                         2
                     ],
-                    "threshold": 0.54
+                    "threshold": 0.6
+                },
+                {
+                    "pattern": [
+                        2
+                    ],
+                    "threshold": 0.6
                 }
             ]
         },
@@ -154,15 +154,16 @@ let currentSystemConfig = {
                         2,
                         3
                     ],
-                    "threshold": 1.0
+                    "threshold": 1.1
                 },
                 {
                     "pattern": [
+                        5,
                         6,
                         7,
                         8
                     ],
-                    "threshold": 1.6
+                    "threshold": 1.7
                 }
             ]
         },
@@ -181,14 +182,14 @@ let currentSystemConfig = {
                         3,
                         4
                     ],
-                    "threshold": 1.5
+                    "threshold": 1.52
                 },
                 {
                     "pattern": [
                         2,
                         3
                     ],
-                    "threshold": 1.1
+                    "threshold": 0.96
                 },
                 {
                     "pattern": [
@@ -202,7 +203,7 @@ let currentSystemConfig = {
                         2,
                         3
                     ],
-                    "threshold": 0.64
+                    "threshold": 0.8
                 }
             ]
         }

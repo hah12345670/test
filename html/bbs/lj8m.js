@@ -51,10 +51,12 @@ document.writeln("");
 document.writeln("");
 document.writeln("<font color=\"#FF0000\">前面撤掉的资料请到62683.com首页查看</font><br><br>");
 document.writeln("");
+
+document.writeln("");
+document.writeln("347期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【琴棋书】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
 document.writeln("");
 document.writeln("");
-document.writeln("");
-document.writeln("346期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【画棋书】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("346期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【画<span style=\'background-color: #FFFF00\'>棋</span>书】</font>开:<font color=\"#FF00FF\">牛18</font>准<br>");
 document.writeln("");
 document.writeln("");
 document.writeln("");

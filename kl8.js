@@ -5,6 +5,10 @@ function renderData(arr) {
     const fragment = document.createDocumentFragment();
 
     arr.forEach((line) => {
+        if (typeof line === 'string' && line.trim() === '<hr>') {
+            fragment.appendChild(document.createElement('hr'));
+            return;
+        }
         const pre = document.createElement('pre');
         pre.className = 'data-card';
         pre.textContent = line || '';

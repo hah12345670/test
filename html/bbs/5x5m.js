@@ -29,6 +29,26 @@ document.writeln("<div class=\'box\'>");
 document.writeln("");
 
 
+document.writeln("  <!--必中每期开始-->");
+document.writeln("<div class=\'bizhong22\'>");
+document.writeln("	<div class=\'bizhong22-tit\'>弑神者（准准准！）15码中特</div>");
+document.writeln("	<div class=\'bizhong22-box\'>");
+document.writeln("    	<div class=\'bizhong22-l\'>");
+document.writeln("        	<ul>");
+document.writeln("            	<li>351期必中三尾：<font color=\'#FF0000\' size=\'4\'>3-4-8</font></li>");
+document.writeln("            	<li>351期必中五尾：<font color=\'#FF0000\' size=\'4\'>3-4-8-6-5</font></li>");
+document.writeln("                <li>必中15码：<font color=\'#FF0000\' size=\'4\'>13.23.43.24.34.44.08.18.28.26.36.46.05.15.45</font></li>");
+document.writeln("            	<li>必中九码：<font color=\'#FF0000\' size=\'4\'>13.23.43.24.34.44.08.18.28</font></li>");
+document.writeln("");
+document.writeln("");
+document.writeln("            </ul>");
+document.writeln("        </div>");
+document.writeln("        </div>");
+document.writeln("      <div class=\'bizhong22-foot\'>351期一尾一码：<font color=\'#FF0000\' size=\'6\'>（13）</font>单车变宝马~</div>");
+document.writeln("");
+document.writeln("</div>");
+document.writeln("<!--必中每期开始-->");
+
 
 document.writeln("  <!--必中每期开始-->");
 document.writeln("<div class=\'bizhong22\'>");
@@ -36,10 +56,9 @@ document.writeln("	<div class=\'bizhong22-tit\'>弑神者（准准准！）15码
 document.writeln("	<div class=\'bizhong22-box\'>");
 document.writeln("    	<div class=\'bizhong22-l\'>");
 document.writeln("        	<ul>");
-document.writeln("            	<li>350期必中三尾：<font color=\'#FF0000\' size=\'4\'>3-9-7</font></li>");
-document.writeln("            	<li>350期必中五尾：<font color=\'#FF0000\' size=\'4\'>3-9-7-1-0</font></li>");
-document.writeln("                <li>必中15码：<font color=\'#FF0000\' size=\'4\'>23.33.43.09.29.49.07.27.37.11.21.31.10.20.30</font></li>");
-document.writeln("            	<li>必中九码：<font color=\'#FF0000\' size=\'4\'>23.33.43.09.29.49.07.27.37</font></li>");
+document.writeln("            	<li>350期必中三尾：<font color=\'#FF0000\' size=\'4\'>3-9-<span style=\'background-color: #FFFF00\'>7</span></font></li>");
+document.writeln("            	<li>350期必中五尾：<font color=\'#FF0000\' size=\'4\'>3-9-<span style=\'background-color: #FFFF00\'>7</span>-1-0</font></li>");
+
 document.writeln("");
 document.writeln("");
 document.writeln("            </ul>");

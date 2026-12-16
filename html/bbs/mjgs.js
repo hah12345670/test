@@ -36,7 +36,8 @@ document.writeln("347期单双【<span style=\'background-color: #FFFF00\'>双�
 document.writeln("348期单双【<span style=\'background-color: #FFFF00\'>单数</span>+猪蛇】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("349期单双【<span style=\'background-color: #FFFF00\'>双数</span>+猴虎】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("350期单双【双数+龙虎】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("350期单双【双数+龙<span style=\'background-color: #FFFF00\'>虎</span>】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("351期单双【双数+虎马】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -63,7 +64,9 @@ document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
-document.writeln("350期家野【野兽+狗鸡】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("351期家野【家禽+龙虎】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("350期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+狗鸡】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("349期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+龙蛇】<font color=\"#FF0000\">√</font><br>	");
 
@@ -139,7 +142,9 @@ document.writeln("347期天地【<span style=\'background-color: #FFFF00\'>地�
 document.writeln("348期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇羊】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("349期天地【天肖+蛇<span style=\'background-color: #FFFF00\'>羊</span>】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("350期天地【天肖+羊虎】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("350期天地【天肖+羊<span style=\'background-color: #FFFF00\'>虎</span>】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("351期天地【天肖+蛇狗】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -159,8 +164,7 @@ document.writeln("");
 document.writeln("	<span style=\'font-size: 13pt\'>");
 document.writeln("");
 
-document.writeln("350期前后【后肖+牛龙】<font color=\"#FF0000\">√</font><br>	");
-
+document.writeln("351期前后【前肖+羊猴】<font color=\"#FF0000\">√</font><br>	");
 
 
 

@@ -37,7 +37,8 @@ document.writeln("348期单双【<span style=\'background-color: #FFFF00\'>单�
 
 document.writeln("349期单双【<span style=\'background-color: #FFFF00\'>双数</span>+猴虎】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("350期单双【双数+龙<span style=\'background-color: #FFFF00\'>虎</span>】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("351期单双【双数+虎马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("351期单双【<span style=\'background-color: #FFFF00\'>双数</span>+虎马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("352期单双【单数+蛇兔】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -63,8 +64,9 @@ document.writeln("<font color=\'#FF0000\' style=\"font-size: 16pt\">【稳中家
 document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
+document.writeln("352期家野【家禽+鼠龙】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("351期家野【家禽+龙虎】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("351期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+龙虎】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("350期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+狗鸡】<font color=\"#FF0000\">√</font><br>	");
 
@@ -144,7 +146,9 @@ document.writeln("349期天地【天肖+蛇<span style=\'background-color: #FFFF
 
 document.writeln("350期天地【天肖+羊<span style=\'background-color: #FFFF00\'>虎</span>】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("351期天地【天肖+蛇狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("351期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇狗】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("352期天地【天肖+蛇鸡】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -164,7 +168,8 @@ document.writeln("");
 document.writeln("	<span style=\'font-size: 13pt\'>");
 document.writeln("");
 
-document.writeln("351期前后【前肖+羊猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("351期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+羊猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("352期前后【前肖+猪狗】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -180,7 +185,7 @@ document.writeln("	</div>");
 document.writeln("	");
 document.writeln("			<table style=border-collapse:collapse border=0 width=100%><tbody><tr><td height=40><p style=text-align:center><font style=\'font-size: 16pt\'>");
 document.writeln("				<strong>");
-document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://aozl62-8.xn--udcie3dva8bh3b6ee.xn--gecrj9c:8443/#62997\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62997b.com</span></font></a></strong></tr></table>");
+document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://aozl62-8.xn--udchf3dwa7bh3b6ee.xn--gecrj9c:8443/#62997\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62997b.com</span></font></a></strong></tr></table>");
 document.writeln("");
 document.writeln("");
 document.writeln("	");

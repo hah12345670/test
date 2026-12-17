@@ -36,7 +36,10 @@ document.writeln("348期王者六肖【猪狗鼠牛龙虎】×<br>");
 document.writeln("349期王者六肖【猴<span style=\'background-color: #FFFF00\'>羊</span>牛蛇虎兔】√<br>");
 
 document.writeln("350期王者六肖【羊龙猴<span style=\'background-color: #FFFF00\'>虎</span>马兔】√<br>");
-document.writeln("351期王者六肖【兔虎牛鸡羊马】√<br>");
+document.writeln("351期王者六肖【兔虎<span style=\'background-color: #FFFF00\'>牛</span>鸡羊马】√<br>");
+document.writeln("352期王者六肖【龙马鼠猪狗蛇】√<br>");
+
+
 
 document.writeln("		");
 document.writeln("		<br></font>	");
@@ -70,8 +73,8 @@ document.writeln("343-345期￥<span style=\'background-color: #FFFF00\'>马</sp
 document.writeln("344-346期￥牛龙狗猴<span style=\'background-color: #FFFF00\'>鸡</span>兔羊￥345期√<br>");
 document.writeln("346-348期￥虎<span style=\'background-color: #FFFF00\'>猴</span>马羊鸡猪狗￥348期√<br>");
 document.writeln("349-351期￥蛇猴猪牛马<span style=\'background-color: #FFFF00\'>羊</span>鸡￥349期√<br>");
-document.writeln("351-353期￥牛鸡狗蛇猪鼠龙￥000期√<br>");
-
+document.writeln("351-353期￥<span style=\'background-color: #FFFF00\'>牛</span>鸡狗蛇猪鼠龙￥351期√<br>");
+document.writeln("352-354期￥狗虎蛇兔羊鼠马￥000期√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");
@@ -96,9 +99,7 @@ document.writeln("		<font color=\'#FF0000\' face=\'微软雅黑\' style=\"font-s
 document.writeln("		");
 document.writeln("		<font face=\'微软雅黑\' style=\"font-size: 14pt\">");
 
-
-
-document.writeln("351期【野兽：龙虎蛇兔】开？00√<br>");
+document.writeln("352期【野兽：龙虎猴兔】开？00√<br>");
 
 
 
@@ -133,8 +134,9 @@ document.writeln("347期【<span style=\'background-color: #FFFF00\'>蛇</span>�
 document.writeln("348期【蛇羊狗鼠兔<span style=\'background-color: #FFFF00\'>猴</span>猪龙马】开猴23√<br>");
 document.writeln("349期【龙马虎兔狗猪鼠猴<span style=\'background-color: #FFFF00\'>羊</span>】开羊48√<br>");
 document.writeln("350期【鼠马蛇<span style=\'background-color: #FFFF00\'>虎</span>羊龙猴兔狗】开虎17√<br>");
-document.writeln("351期【龙猪马虎鼠猴兔牛蛇】开？00√<br>");
+document.writeln("351期【龙猪马虎鼠猴兔<span style=\'background-color: #FFFF00\'>牛</span>蛇】开牛42√<br>");
 
+document.writeln("352期【马虎猴狗鸡牛兔蛇龙】开？00√<br>");
 
 document.writeln("		<br></font>	");
 document.writeln("		</b></td>");

@@ -20,8 +20,7 @@ document.writeln("<table border=\'0\' width=\'100%\' bordercolor=\'#008000\'>");
 document.writeln("");
 document.writeln("");
 document.writeln("");
-document.writeln("<script src=\"https://aozl62-8.xn--udchf3dwa7bh3b6ee.xn--gecrj9c:8443/bbs/66xx.js\"></script>");
-document.writeln("");
+
 document.writeln("");
 document.writeln("	<tr>");
 document.writeln("		<td>");
@@ -51,9 +50,11 @@ document.writeln("");
 document.writeln("");
 document.writeln("<font color=\"#FF0000\">前面撤掉的资料请到62683.com首页查看</font><br><br>");
 document.writeln("");
-
 document.writeln("");
-document.writeln("352期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【棋书画】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("353期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【棋书画】</font>开:<font color=\"#FF00FF\">？00</font>准<br>");
+document.writeln("");
+document.writeln("");
+document.writeln("352期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【棋书画】</font>开:<font color=\"#FF00FF\">兔16</font>错<br>");
 document.writeln("");
 document.writeln("");
 document.writeln("351期：【琴棋书画】<font style=\"font-size: 16pt\" color=\"#990000\">【书<span style=\'background-color: #FFFF00\'>棋</span>画】</font>开:<font color=\"#FF00FF\">牛42</font>准<br>");

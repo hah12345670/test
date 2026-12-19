@@ -38,7 +38,8 @@ document.writeln("348期单双【<span style=\'background-color: #FFFF00\'>单�
 document.writeln("349期单双【<span style=\'background-color: #FFFF00\'>双数</span>+猴虎】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("350期单双【双数+龙<span style=\'background-color: #FFFF00\'>虎</span>】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("351期单双【<span style=\'background-color: #FFFF00\'>双数</span>+虎马】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("352期单双【单数+蛇兔】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("352期单双【单数+蛇<span style=\'background-color: #FFFF00\'>兔</span>】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("353期单双【单数+鸡蛇】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -64,7 +65,15 @@ document.writeln("<font color=\'#FF0000\' style=\"font-size: 16pt\">【稳中家
 document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
-document.writeln("352期家野【家禽+鼠龙】<font color=\"#FF0000\">√</font><br>	");
+
+
+
+
+
+
+document.writeln("353期家野【家禽+蛇虎】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("352期家野【家禽+鼠龙】<font color=\"#FF0000\">×</font><br>	");
 
 document.writeln("351期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+龙虎】<font color=\"#FF0000\">√</font><br>	");
 
@@ -148,7 +157,8 @@ document.writeln("350期天地【天肖+羊<span style=\'background-color: #FFFF
 
 document.writeln("351期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇狗】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("352期天地【天肖+蛇鸡】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("352期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇鸡】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("353期天地【地肖+兔猴】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -169,7 +179,9 @@ document.writeln("	<span style=\'font-size: 13pt\'>");
 document.writeln("");
 
 document.writeln("351期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+羊猴】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("352期前后【前肖+猪狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("352期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+猪狗】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("353期前后【后肖+蛇鼠】<font color=\"#FF0000\">√</font><br>	");
 
 
 

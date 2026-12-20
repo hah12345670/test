@@ -40,8 +40,8 @@ document.writeln("350期单双【双数+龙<span style=\'background-color: #FFFF
 document.writeln("351期单双【<span style=\'background-color: #FFFF00\'>双数</span>+虎马】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("352期单双【单数+蛇<span style=\'background-color: #FFFF00\'>兔</span>】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("353期单双【<span style=\'background-color: #FFFF00\'>单数</span>+鸡蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("354期单双【单数+猪鸡】<font color=\"#FF0000\">√</font><br>	");
-
+document.writeln("354期单双【单数+猪鸡】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("355期单双【双数+猴虎】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -70,8 +70,9 @@ document.writeln("");
 
 
 
+document.writeln("355期家野【野兽+牛马】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("354期家野【野兽+猪马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("354期家野【野兽+猪马】<font color=\"#FF0000\">×</font><br>	");
 
 document.writeln("353期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+蛇虎】<font color=\"#FF0000\">√</font><br>	");
 
@@ -113,20 +114,6 @@ document.writeln("334期家野【<span style=\'background-color: #FFFF00\'>家�
 
 document.writeln("333期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+马羊】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("332期家野【野兽+狗猪】<font color=\"#FF0000\">×</font><br>	");
-
-document.writeln("331期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+龙猴】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("330期家野【家禽+<span style=\'background-color: #FFFF00\'>蛇</span>猴】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("329期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+鼠兔】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("328期家野【野兽+<span style=\'background-color: #FFFF00\'>牛</span>马】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("327期家野【野兽+<span style=\'background-color: #FFFF00\'>狗</span>鸡】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("326期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+狗猪】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("325期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+马狗】<font color=\"#FF0000\">√</font><br>	");
 
 
 document.writeln("");
@@ -161,7 +148,8 @@ document.writeln("351期天地【<span style=\'background-color: #FFFF00\'>天�
 
 document.writeln("352期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇鸡】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("353期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+兔猴】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("354期天地【地肖+猴马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("354期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+猴马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("355期天地【天肖+蛇虎】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -186,7 +174,8 @@ document.writeln("352期前后【<span style=\'background-color: #FFFF00\'>前�
 
 document.writeln("353期前后【<span style=\'background-color: #FFFF00\'>后肖</span>+蛇鼠】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("354期前后【前肖+马狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("354期前后【前肖+马狗】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("355期前后【前肖+猴猪】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -202,7 +191,7 @@ document.writeln("	</div>");
 document.writeln("	");
 document.writeln("			<table style=border-collapse:collapse border=0 width=100%><tbody><tr><td height=40><p style=text-align:center><font style=\'font-size: 16pt\'>");
 document.writeln("				<strong>");
-document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://aozl62-8.xn--udchf3dwa7bh3b6ee.xn--gecrj9c:8443/#62997\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62997b.com</span></font></a></strong></tr></table>");
+document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://aozl62-8.xn--udchf3dwa7bdc5bd6hc.xn--gecrj9c:8443/#62997\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62997b.com</span></font></a></strong></tr></table>");
 document.writeln("");
 document.writeln("");
 document.writeln("	");

@@ -36,8 +36,30 @@ document.writeln("	<div class=\'bizhong22-tit\'>弑神者（准准准！）15码
 document.writeln("	<div class=\'bizhong22-box\'>");
 document.writeln("    	<div class=\'bizhong22-l\'>");
 document.writeln("        	<ul>");
-document.writeln("            	<li>355期必中三尾：<font color=\'#FF0000\' size=\'4\'>6-8-5</font></li>");
-document.writeln("            	<li>355期必中五尾：<font color=\'#FF0000\' size=\'4\'>6-8-5-4-2</font></li>");
+document.writeln("            	<li>356期必中三尾：<font color=\'#FF0000\' size=\'4\'>3-1-4</font></li>");
+document.writeln("            	<li>356期必中五尾：<font color=\'#FF0000\' size=\'4\'>3-1-4-6-7</font></li>");
+document.writeln("                <li>必中15码：<font color=\'#FF0000\' size=\'4\'>03.23.33.11.21.31.14.24.34.26.36.46.07.17.27</font></li>");
+document.writeln("            	<li>必中九码：<font color=\'#FF0000\' size=\'4\'>03.23.33.11.21.31.14.24.34</font></li>");
+document.writeln("");
+document.writeln("");
+document.writeln("            </ul>");
+document.writeln("        </div>");
+document.writeln("        </div>");
+document.writeln("      <div class=\'bizhong22-foot\'>356期一尾一码：<font color=\'#FF0000\' size=\'6\'>（03）</font>单车变宝马~</div>");
+document.writeln("");
+document.writeln("</div>");
+document.writeln("<!--必中每期开始-->");
+
+
+
+document.writeln("  <!--必中每期开始-->");
+document.writeln("<div class=\'bizhong22\'>");
+document.writeln("	<div class=\'bizhong22-tit\'>弑神者（准准准！）15码中特</div>");
+document.writeln("	<div class=\'bizhong22-box\'>");
+document.writeln("    	<div class=\'bizhong22-l\'>");
+document.writeln("        	<ul>");
+document.writeln("            	<li>355期必中三尾：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>6</span>-8-5</font></li>");
+document.writeln("            	<li>355期必中五尾：<font color=\'#FF0000\' size=\'4\'><span style=\'background-color: #FFFF00\'>6</span>-8-5-4-2</font></li>");
 document.writeln("                <li>必中15码：<font color=\'#FF0000\' size=\'4\'>16.36.46.08.28.38.25.35.45.14.24.34.22.32.42</font></li>");
 document.writeln("            	<li>必中九码：<font color=\'#FF0000\' size=\'4\'>16.36.46.08.28.38.25.35.45</font></li>");
 document.writeln("");

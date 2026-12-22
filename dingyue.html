@@ -206,16 +206,16 @@
 </head>
 <body>
   <div class="toolbar">
-    <button id="startBtn">长风订阅</button>
-    <button id="latestBtn" class="secondary">FreeV2rayNode</button>
+    <button id="startBtn">链接订阅提取器1</button>
+    <button id="latestBtn" class="secondary">链接订阅提取器2</button>
     <p class="target-hint"></p>
   </div>
 
   <div id="status" class="status"></div>
 
-  <!-- 先展示 5 个节点页信息 -->
+  <!-- 先展示节点页信息（数量由 CFMEM_NODE_LIMIT 控制） -->
   <section id="nodeIndexSection" class="node-index" style="display:none;">
-    <h3>节点页列表（前 5 个）</h3>
+    <h3 id="nodeIndexTitle">节点页列表</h3>
     <ol id="nodeIndexList"></ol>
   </section>
 
@@ -224,6 +224,7 @@
   <script>
     const HOME_URL = 'https://www.cfmem.com/';
     const FREE_NODE_HOME_URL = 'https://www.freev2raynode.com/';
+    const CFMEM_NODE_LIMIT = 3;
     const EXCLUDE_PATTERN = /(订阅导入教程|导入教程|使用教程|教程|tutorial|guide)/i;
     const CORS_PROXIES = [
       (url) => `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
@@ -234,6 +235,7 @@
     const latestBtn = document.getElementById('latestBtn');
     const statusEl = document.getElementById('status');
     const nodeIndexSection = document.getElementById('nodeIndexSection');
+    const nodeIndexTitle = document.getElementById('nodeIndexTitle');
     const nodeIndexList = document.getElementById('nodeIndexList');
     const resultListEl = document.getElementById('resultList');
 
@@ -281,9 +283,9 @@
       resultListEl.innerHTML = '';
     }
 
-    function getTop5Nodes(homeHtml) {
+    function getTopNodes(homeHtml, limit = CFMEM_NODE_LIMIT) {
       const doc = new DOMParser().parseFromString(homeHtml, 'text/html');
-      const cards = Array.from(doc.querySelectorAll('div.card')).slice(0, 5);
+      const cards = Array.from(doc.querySelectorAll('div.card')).slice(0, limit);
       const nodes = [];
       const seen = new Set();
 
@@ -302,7 +304,7 @@
         });
       }
 
-      return nodes.slice(0, 5);
+      return nodes.slice(0, limit);
     }
 
     function isTutorialLink(text, href) {
@@ -433,6 +435,7 @@
 
     function renderNodeIndex(nodes) {
       nodeIndexSection.style.display = 'block';
+      nodeIndexTitle.textContent = `节点页列表（前 ${CFMEM_NODE_LIMIT} 个）`;
       nodeIndexList.innerHTML = nodes
         .map(
           (node, i) => `
@@ -460,12 +463,12 @@
       let totalLinks = 0;
 
       try {
-        statusEl.textContent = '1/2 正在访问 cfmem 首页并提取前 5 个节点页信息...';
+        statusEl.textContent = `1/2 正在访问 cfmem 首页并提取前 ${CFMEM_NODE_LIMIT} 个节点页信息...`;
         const homeHtml = await fetchHtml(HOME_URL);
-        const nodes = getTop5Nodes(homeHtml);
+        const nodes = getTopNodes(homeHtml);
 
         if (!nodes.length) {
-          throw new Error('首页未找到前 5 个节点链接（可能被拦截或 DOM 结构变化）');
+          throw new Error(`首页未找到前 ${CFMEM_NODE_LIMIT} 个节点链接（可能被拦截或 DOM 结构变化）`);
         }
 
         renderNodeIndex(nodes);

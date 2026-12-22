@@ -60,6 +60,14 @@
       touch-action: manipulation;
     }
 
+    button.secondary {
+      background: #0f766e;
+    }
+
+    button.secondary:hover:not(:disabled) {
+      background: #115e59;
+    }
+
     button:hover:not(:disabled) {
       background: var(--primary-hover);
     }
@@ -67,19 +75,6 @@
     button:disabled {
       opacity: 0.6;
       cursor: not-allowed;
-    }
-
-    button.copy-link-btn {
-      flex-shrink: 0;
-      min-height: 28px;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      background: #2563eb;
-    }
-
-    button.copy-link-btn.copied {
-      background: #16a34a;
     }
 
     .target-hint {
@@ -177,72 +172,14 @@
       overflow-wrap: anywhere;
     }
 
+    .sub-item-text {
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+
     a {
       color: var(--primary);
       text-underline-offset: 2px;
-    }
-
-    .summary-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin: 18px 0 8px;
-    }
-
-    .summary-header h3 {
-      margin: 0;
-      font-size: 16px;
-    }
-
-    .summary-box {
-      margin: 0;
-      background: #0f172a;
-      color: #e2e7eb;
-      padding: 12px 14px;
-      border-radius: 8px;
-      overflow: auto;
-      max-height: 60vh;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 12px;
-    }
-
-    .summary-group {
-      margin-bottom: 12px;
-    }
-
-    .summary-group:last-child {
-      margin-bottom: 0;
-    }
-
-    .summary-title {
-      color: #cbd5e1;
-      overflow-wrap: anywhere;
-      margin-bottom: 4px;
-    }
-
-    .summary-note {
-      color: #94a3b8;
-      padding-left: 12px;
-      overflow-wrap: anywhere;
-    }
-
-    .summary-note.err {
-      color: #fca5a5;
-    }
-
-    .summary-link-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 4px 0 4px 12px;
-    }
-
-    .summary-href {
-      color: #e2e7eb;
-      overflow-wrap: anywhere;
-      user-select: all;
     }
 
     @media (max-width: 600px) {
@@ -251,7 +188,8 @@
         align-items: stretch;
       }
 
-      #startBtn {
+      #startBtn,
+      #latestBtn {
         width: 100%;
       }
 
@@ -263,25 +201,13 @@
         margin-left: 0;
         margin-top: 4px;
       }
-
-      .summary-link-row {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 4px;
-        padding-bottom: 8px;
-        border-bottom: 1px solid rgba(148, 163, 184, 0.16);
-      }
-
-      .summary-group .summary-link-row:last-child {
-        border-bottom: 0;
-        padding-bottom: 4px;
-      }
     }
   </style>
 </head>
 <body>
   <div class="toolbar">
     <button id="startBtn">5个订阅链接提取</button>
+    <button id="latestBtn" class="secondary">最新订阅链接提取</button>
     <p class="target-hint"></p>
   </div>
 
@@ -295,24 +221,21 @@
 
   <div id="resultList"></div>
 
-  <section id="summarySection" style="display:none;">
-    <div class="summary-header">
-      <h3>汇总</h3>
-    </div>
-    <div id="summaryBox" class="summary-box"></div>
-  </section>
-
   <script>
     const HOME_URL = 'https://www.cfmem.com/';
+    const FREE_NODE_HOME_URL = 'https://www.freev2raynode.com/';
     const EXCLUDE_PATTERN = /(订阅导入教程|导入教程|使用教程|教程|tutorial|guide)/i;
+    const CORS_PROXIES = [
+      (url) => `https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
+      (url) => `https://corsproxy.io/?${encodeURIComponent(url)}`
+    ];
 
     const startBtn = document.getElementById('startBtn');
+    const latestBtn = document.getElementById('latestBtn');
     const statusEl = document.getElementById('status');
     const nodeIndexSection = document.getElementById('nodeIndexSection');
     const nodeIndexList = document.getElementById('nodeIndexList');
     const resultListEl = document.getElementById('resultList');
-    const summarySection = document.getElementById('summarySection');
-    const summaryBoxEl = document.getElementById('summaryBox');
 
     function escapeHtml(str = '') {
       return String(str)
@@ -322,30 +245,40 @@
         .replaceAll('"', '&quot;');
     }
 
-    async function copyText(text, fallbackEl) {
-      if (!text) return false;
-      try {
-        await navigator.clipboard.writeText(text);
-        return true;
-      } catch {
-        if (fallbackEl) {
-          const range = document.createRange();
-          range.selectNodeContents(fallbackEl);
-          const sel = window.getSelection();
-          sel.removeAllRanges();
-          sel.addRange(range);
-        }
-        return false;
-      }
-    }
-
-    async function fetchHtml(targetUrl) {
+    async function requestHtml(targetUrl) {
       const res = await fetch(targetUrl, { mode: 'cors', credentials: 'omit' });
       const html = await res.text();
       if (!res.ok) {
         throw new Error(`HTTP ${res.status}`);
       }
       return html;
+    }
+
+    async function fetchHtml(targetUrl) {
+      try {
+        return await requestHtml(targetUrl);
+      } catch (directErr) {
+        let lastErr = directErr;
+        for (const makeProxyUrl of CORS_PROXIES) {
+          try {
+            return await requestHtml(makeProxyUrl(targetUrl));
+          } catch (proxyErr) {
+            lastErr = proxyErr;
+          }
+        }
+        throw new Error(`${directErr.message}；代理回退也失败：${lastErr.message}`);
+      }
+    }
+
+    function setButtonsDisabled(disabled) {
+      startBtn.disabled = disabled;
+      latestBtn.disabled = disabled;
+    }
+
+    function resetView() {
+      nodeIndexSection.style.display = 'none';
+      nodeIndexList.innerHTML = '';
+      resultListEl.innerHTML = '';
     }
 
     function getTop5Nodes(homeHtml) {
@@ -407,6 +340,97 @@
       return links;
     }
 
+    function getFirstFreeNodeArticle(homeHtml) {
+      const doc = new DOMParser().parseFromString(homeHtml, 'text/html');
+      const items = Array.from(doc.querySelectorAll('div.row.item.py-3'));
+
+      for (const item of items) {
+        const anchor = item.querySelector('div.col-md-3 a[href]');
+        const spanText = (anchor?.querySelector('span')?.textContent || '').trim();
+        const rawHref = anchor?.getAttribute('href')?.trim();
+
+        if (spanText === '免费节点' && rawHref) {
+          const url = new URL(rawHref, FREE_NODE_HOME_URL).toString();
+          const title = (item.querySelector('h2, h3, .title, a[title]')?.textContent || spanText).trim();
+          return { title, url };
+        }
+      }
+
+      return null;
+    }
+
+    function extractParagraphItem(pEl, baseUrl) {
+      const anchor = pEl.querySelector('a[href]');
+      const text = (pEl.textContent || '').trim();
+      let href = '';
+
+      if (anchor) {
+        const rawHref = anchor.getAttribute('href')?.trim();
+        if (rawHref) {
+          try {
+            href = new URL(rawHref, baseUrl).toString();
+          } catch {
+            href = rawHref;
+          }
+        }
+      }
+
+      return { text, href };
+    }
+
+    function isClashStopParagraph(pEl) {
+      if (!pEl || pEl.tagName !== 'P') return false;
+      const strong = pEl.querySelector('strong');
+      if (!strong) return false;
+      const strongText = (strong.textContent || '').replace(/\s+/g, '').trim();
+      const pText = (pEl.textContent || '').replace(/\s+/g, '').trim();
+      return strongText === 'Clash免费节点' && pText === 'Clash免费节点';
+    }
+
+    function getLatestSubscriptionParagraphs(detailHtml, detailUrl) {
+      const doc = new DOMParser().parseFromString(detailHtml, 'text/html');
+      const contentEl = doc.querySelector('div.panel-body div.post-content-content');
+      if (!contentEl) {
+        throw new Error('未找到 div.panel-body -> div.post-content-content');
+      }
+
+      const headings = Array.from(contentEl.querySelectorAll('h2'));
+      const subHeading = headings.find((h) => (h.textContent || '').trim().includes('订阅链接'));
+      if (!subHeading) {
+        throw new Error('未找到 <h2>订阅链接</h2>');
+      }
+
+      // 收集紧跟在 <h2>订阅链接</h2> 之后的全部 <p>（遇到下一个同级/更高标题或 <p><strong>Clash免费节点</strong></p> 时停止）
+      const paragraphs = [];
+      let sibling = subHeading.nextElementSibling;
+      let stopped = false;
+
+      while (sibling && !stopped) {
+        if (/^H[1-6]$/i.test(sibling.tagName)) break;
+        if (sibling.tagName === 'P') {
+          if (isClashStopParagraph(sibling)) {
+            stopped = true;
+            break;
+          }
+          paragraphs.push(sibling);
+        } else {
+          for (const p of sibling.querySelectorAll('p')) {
+            if (isClashStopParagraph(p)) {
+              stopped = true;
+              break;
+            }
+            paragraphs.push(p);
+          }
+        }
+        sibling = sibling.nextElementSibling;
+      }
+
+      return paragraphs.map((p, idx) => ({
+        index: idx + 1,
+        ...extractParagraphItem(p, detailUrl)
+      }));
+    }
+
     function renderNodeIndex(nodes) {
       nodeIndexSection.style.display = 'block';
       nodeIndexList.innerHTML = nodes
@@ -429,65 +453,14 @@
       badge.className = `badge ${type}`.trim();
     }
 
-    function renderSummary(records) {
-      if (!records.length) {
-        summarySection.style.display = 'none';
-        summaryBoxEl.innerHTML = '';
-        return;
-      }
-
-      summarySection.style.display = 'block';
-      summaryBoxEl.innerHTML = records
-        .map((rec) => {
-          const header = `<div class="summary-title">节点页${rec.index}：${escapeHtml(rec.url)}</div>`;
-          if (rec.error) {
-            return `<div class="summary-group">${header}<div class="summary-note err">失败：${escapeHtml(rec.error)}</div></div>`;
-          }
-          if (!rec.hrefs.length) {
-            return `<div class="summary-group">${header}<div class="summary-note">(无)</div></div>`;
-          }
-          const rows = rec.hrefs
-            .map(
-              (h) => `
-                <div class="summary-link-row">
-                  <span class="summary-href">${escapeHtml(h)}</span>
-                  <button type="button" class="copy-link-btn" data-href="${escapeHtml(h)}">复制</button>
-                </div>
-              `
-            )
-            .join('');
-          return `<div class="summary-group">${header}${rows}</div>`;
-        })
-        .join('');
-    }
-
-    summaryBoxEl.addEventListener('click', async (e) => {
-      const btn = e.target.closest('.copy-link-btn');
-      if (!btn) return;
-      const href = btn.getAttribute('data-href') || '';
-      const hrefEl = btn.previousElementSibling;
-      const ok = await copyText(href, hrefEl);
-      btn.textContent = ok ? '已复制' : '已全选';
-      btn.classList.add('copied');
-      setTimeout(() => {
-        btn.textContent = '复制';
-        btn.classList.remove('copied');
-      }, 1400);
-    });
-
     startBtn.addEventListener('click', async () => {
-      startBtn.disabled = true;
-      nodeIndexSection.style.display = 'none';
-      nodeIndexList.innerHTML = '';
-      resultListEl.innerHTML = '';
-      summarySection.style.display = 'none';
-      summaryBoxEl.innerHTML = '';
+      setButtonsDisabled(true);
+      resetView();
 
-      const summaryRecords = [];
       let totalLinks = 0;
 
       try {
-        statusEl.textContent = '1/2 正在直接访问首页并提取前 5 个节点页信息...';
+        statusEl.textContent = '1/2 正在访问 cfmem 首页并提取前 5 个节点页信息...';
         const homeHtml = await fetchHtml(HOME_URL);
         const nodes = getTop5Nodes(homeHtml);
 
@@ -516,11 +489,7 @@
           try {
             const nodeHtml = await fetchHtml(node.url);
             const links = getNodeSubLinks(nodeHtml, node.url);
-            const hrefs = links.map((l) => l.href);
-            totalLinks += hrefs.length;
-
-            summaryRecords.push({ index: i + 1, url: node.url, hrefs, error: null });
-            renderSummary(summaryRecords);
+            totalLinks += links.length;
 
             setNodeBadge(i, `${links.length} 条链接`, 'ok');
             bodyEl.className = '';
@@ -533,9 +502,6 @@
                   .join('')}</ul>`
               : '<ul><li>未找到符合条件的链接</li></ul>';
           } catch (err) {
-            summaryRecords.push({ index: i + 1, url: node.url, hrefs: [], error: err.message });
-            renderSummary(summaryRecords);
-
             setNodeBadge(i, '失败', 'err');
             bodyEl.className = 'err';
             bodyEl.textContent = `节点页抓取失败：${err.message}`;
@@ -547,7 +513,55 @@
         statusEl.textContent = '执行失败';
         resultListEl.innerHTML = `<div class="err">首页抓取失败：${escapeHtml(err.message)}（若控制台提示 CORS / Failed to fetch，说明浏览器直连被跨域或反爬阻止）</div>`;
       } finally {
-        startBtn.disabled = false;
+        setButtonsDisabled(false);
+      }
+    });
+
+    latestBtn.addEventListener('click', async () => {
+      setButtonsDisabled(true);
+      resetView();
+
+      try {
+        statusEl.textContent = '1/2 正在访问 freev2raynode 首页查找首个“免费节点”...';
+        const homeHtml = await fetchHtml(FREE_NODE_HOME_URL);
+        const article = getFirstFreeNodeArticle(homeHtml);
+
+        if (!article) {
+          throw new Error('未在 div.row.item.py-3 中找到分类为“免费节点”的条目');
+        }
+
+        statusEl.textContent = '2/2 正在抓取节点详情页并提取订阅链接...';
+        const detailHtml = await fetchHtml(article.url);
+        const items = getLatestSubscriptionParagraphs(detailHtml, article.url);
+
+        resultListEl.innerHTML = `
+          <div class="node-card">
+            <div class="node-url">
+              最新免费节点（${escapeHtml(article.title)}）：
+              <a href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(article.url)}</a>
+              <span class="badge ok">${items.length} 项</span>
+            </div>
+            ${
+              items.length
+                ? `<ul>${items
+                    .map((item) => {
+                      const linkPart = item.href
+                        ? ` — <a href="${escapeHtml(item.href)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.href)}</a>`
+                        : '';
+                      return `<li><strong>第 ${item.index} 个 &lt;p&gt;</strong>: <span class="sub-item-text">${escapeHtml(item.text || '（空）')}</span>${linkPart}</li>`;
+                    })
+                    .join('')}</ul>`
+                : '<div class="err">未获取到订阅链接后的 &lt;p&gt; 内容</div>'
+            }
+          </div>
+        `;
+
+        statusEl.textContent = `完成：已提取 ${items.length} 条最新订阅链接段落`;
+      } catch (err) {
+        statusEl.textContent = '执行失败';
+        resultListEl.innerHTML = `<div class="err">最新订阅链接抓取失败：${escapeHtml(err.message)}（若控制台提示 CORS / Failed to fetch，说明浏览器直连被跨域或反爬阻止）</div>`;
+      } finally {
+        setButtonsDisabled(false);
       }
     });
   </script>

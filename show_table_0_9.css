@@ -94,6 +94,30 @@ body {
 	justify-content: center;
 }
 
+/* 快捷规则组独占一行 */
+.preset-btn-wrapper {
+	flex-basis: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 6px;
+}
+/* 大 / 小 / 奇 / 偶 快捷按钮样式与选中态 */
+.preset-btn {
+	color: #1565c0;
+	background-color: #e3f2fd;
+	border-color: #bbdefb;
+}
+.preset-btn:hover {
+	background-color: #bbdefb;
+}
+.preset-btn.active {
+	background-color: #1976d2;
+	color: #ffffff;
+	border-color: #1565c0;
+	box-shadow: 0 2px 6px rgba(25, 118, 210, 0.28);
+}
+
 .action-btn {
 	flex: 1;
 	max-width: 120px;
@@ -227,6 +251,21 @@ body {
 	.interactive-panel {
 			padding: 10px;
 	}
+
+	.preset-btn-wrapper {
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		width: 100%;
+		gap: 5px;
+	}
+	.preset-btn-wrapper .action-btn {
+		max-width: none;
+		min-width: 0;
+		width: 100%;
+		padding: 0 4px;
+		font-size: 0.75rem;
+	}
+
 	/* 顶部按钮变成5*2紧凑网格 */
 	.btn-container {
 			display: grid;
@@ -270,6 +309,7 @@ body {
 @media (min-width: 600px) {
 	.control-wrapper {
 			flex-direction: row;
+			flex-wrap: wrap;
 			justify-content: space-between;
 	}
 	.action-btn-wrapper {

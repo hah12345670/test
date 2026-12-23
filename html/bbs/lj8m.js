@@ -50,7 +50,7 @@ document.writeln("");
 document.writeln("");
 document.writeln("<font color=\"#FF0000\">前面撤掉的资料请到62683.com首页查看</font><br><br>");
 document.writeln("");
-document.writeln("<p align=\"center\">357期:<font color=\"#F36\">天地生肖</font>〖<span style=\"color: #09F; background-color: #FFFF00;\">62581.com高手榜查看</span>〗开:？00中</p>	");
+document.writeln("<p align=\"center\">357期:<font color=\"#F36\">天地生肖</font>〖<span style=\"color: #09F; background-color: #FFFF00;\">地肖</span>〗开:？00中</p>	");
 document.writeln("<p align=\"center\">356期:<font color=\"#F36\">天地生肖</font>〖<span style=\"color: #09F; background-color: #FFFF00;\">地肖</span>〗开:兔40错</p>	");
 document.writeln("<p align=\"center\">355期:<font color=\"#F36\">天地生肖</font>〖<span style=\"color: #09F; background-color: #FFFF00;\">天肖</span>〗开:牛06中</p>	");
 document.writeln("	");

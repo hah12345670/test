@@ -44,8 +44,8 @@ document.writeln("354期单双【单数+猪鸡】<font color=\"#FF0000\">×</fon
 document.writeln("355期单双【<span style=\'background-color: #FFFF00\'>双数</span>+猴虎】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("356期单双【<span style=\'background-color: #FFFF00\'>双数</span>+马鼠】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("357期单双【<span style=\'background-color: #FFFF00\'>单数</span>+牛鸡】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("358期单双【双数+狗马】<font color=\"#FF0000\">√</font><br>	");
-
+document.writeln("358期单双【双数+狗马】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("359期单双【单数+牛蛇】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -70,7 +70,11 @@ document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
-document.writeln("358期家野【家禽+蛇猴】<font color=\"#FF0000\">√</font><br>	");
+
+
+document.writeln("359期家野【野兽+鸡狗】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("358期家野【家禽+蛇<span style=\'background-color: #FFFF00\'>猴</span>】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("357期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+兔猴】<font color=\"#FF0000\">√</font><br>	");
 
@@ -153,7 +157,8 @@ document.writeln("354期天地【<span style=\'background-color: #FFFF00\'>地�
 document.writeln("355期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇虎】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("356期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+虎鸡】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("357期天地【天肖+蛇羊】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("358期天地【天肖+鸡蛇】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("358期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+鸡蛇】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("359期天地【地肖+马猪】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -182,7 +187,8 @@ document.writeln("354期前后【前肖+马狗】<font color=\"#FF0000\">×</fon
 document.writeln("355期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+猴猪】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("356期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+猪猴】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("357期前后【前肖+马羊】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("358期前后【前肖+狗猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("358期前后【前肖+狗<span style=\'background-color: #FFFF00\'>猴</span>】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("359期前后【前肖+猴狗】<font color=\"#FF0000\">√</font><br>	");
 
 
 

@@ -45,7 +45,8 @@ document.writeln("355期单双【<span style=\'background-color: #FFFF00\'>双�
 document.writeln("356期单双【<span style=\'background-color: #FFFF00\'>双数</span>+马鼠】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("357期单双【<span style=\'background-color: #FFFF00\'>单数</span>+牛鸡】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("358期单双【双数+狗马】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("359期单双【单数+牛蛇】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("359期单双【单数+牛蛇】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("360期单双【单数+鸡猪】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -71,8 +72,9 @@ document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
 
+document.writeln("360期家野【家禽+鼠猴】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("359期家野【野兽+鸡狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("359期家野【野兽+鸡狗】<font color=\"#FF0000\">×</font><br>	");
 
 document.writeln("358期家野【家禽+蛇<span style=\'background-color: #FFFF00\'>猴</span>】<font color=\"#FF0000\">√</font><br>	");
 
@@ -158,7 +160,8 @@ document.writeln("355期天地【<span style=\'background-color: #FFFF00\'>天�
 document.writeln("356期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+虎鸡】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("357期天地【天肖+蛇羊】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("358期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+鸡蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("359期天地【地肖+马猪】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("359期天地【地肖+马<span style=\'background-color: #FFFF00\'>猪</span>】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("360期天地【天肖+蛇狗】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -188,7 +191,8 @@ document.writeln("355期前后【<span style=\'background-color: #FFFF00\'>前�
 document.writeln("356期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+猪猴】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("357期前后【前肖+马羊】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("358期前后【前肖+狗<span style=\'background-color: #FFFF00\'>猴</span>】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("359期前后【前肖+猴狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("359期前后【前肖+猴狗】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("360期前后【前肖+鸡狗】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -204,7 +208,7 @@ document.writeln("	</div>");
 document.writeln("	");
 document.writeln("			<table style=border-collapse:collapse border=0 width=100%><tbody><tr><td height=40><p style=text-align:center><font style=\'font-size: 16pt\'>");
 document.writeln("				<strong>");
-document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://aozl62-8.xn--udchf3dwa7bdc5bd6hc.xn--gecrj9c:8443/#62997\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62997b.com</span></font></a></strong></tr></table>");
+document.writeln("				<a target=\"_blank\" style=\"text-decoration: none\" href=\"https://aozl62-25.xn--udchf3dwa7bdc5bd6hc.xn--gecrj9c:8443/#62997\"><span style=font-family:楷体;color:#00f>更多好料请关注</span><font color=\'#FF0000\'><span style=font-family:楷体;font-size:17pt;>62997b.com</span></font></a></strong></tr></table>");
 document.writeln("");
 document.writeln("");
 document.writeln("	");

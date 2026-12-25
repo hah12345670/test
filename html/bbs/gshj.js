@@ -44,7 +44,10 @@ document.writeln("355期王者六肖【虎猪龙<span style=\'background-color: 
 document.writeln("356期王者六肖【虎龙<span style=\'background-color: #FFFF00\'>兔</span>狗羊猴】√<br>");
 document.writeln("357期王者六肖【<span style=\'background-color: #FFFF00\'>狗</span>蛇龙猪鸡牛】√<br>");
 document.writeln("358期王者六肖【<span style=\'background-color: #FFFF00\'>猴</span>马蛇狗牛羊】√<br>");
-document.writeln("359期王者六肖【鼠羊兔猴龙狗】√<br>");
+document.writeln("359期王者六肖【鼠羊兔猴龙狗】×<br>");
+document.writeln("360期王者六肖【狗蛇牛猪鸡兔】√<br>");
+
+
 
 document.writeln("		");
 document.writeln("		<br></font>	");
@@ -82,7 +85,8 @@ document.writeln("351-353期￥<span style=\'background-color: #FFFF00\'>牛</sp
 document.writeln("352-354期￥狗虎蛇<span style=\'background-color: #FFFF00\'>兔</span>羊鼠马￥352期√<br>");
 document.writeln("353-355期￥蛇<span style=\'background-color: #FFFF00\'>牛</span>鸡鼠兔龙猴￥355期√<br>");
 document.writeln("356-358期￥龙鼠猴马牛虎<span style=\'background-color: #FFFF00\'>兔</span>￥356期√<br>");
-document.writeln("357-359期￥牛虎羊鼠猪蛇马￥000期√<br>");
+document.writeln("357-359期￥牛虎羊鼠<span style=\'background-color: #FFFF00\'>猪</span>蛇马￥359期√<br>");
+document.writeln("359-361期￥马虎鸡兔龙牛羊￥000期√<br>");
 
 
 
@@ -114,7 +118,8 @@ document.writeln("357期【<span style=\'background-color: #FFFF00\'>家禽</spa
 
 document.writeln("358期【<span style=\'background-color: #FFFF00\'>野兽</span>：龙虎鼠<span style=\'background-color: #FFFF00\'>猴</span>】开猴11√<br>");
 
-document.writeln("359期【野兽：龙猴虎鼠】开？00√<br>");
+document.writeln("359期【野兽：龙猴虎鼠】开猪20×<br>");
+document.writeln("360期【家禽：牛马狗猪】开？00√<br>");
 
 
 document.writeln("		<br></font>	");
@@ -158,7 +163,8 @@ document.writeln("355期【兔猪鼠蛇<span style=\'background-color: #FFFF00\'
 document.writeln("356期【猪牛狗龙羊鸡猴虎<span style=\'background-color: #FFFF00\'>兔</span>】开兔40√<br>");
 document.writeln("357期【羊龙<span style=\'background-color: #FFFF00\'>狗</span>猪马牛虎猴兔】开狗45√<br>");
 document.writeln("358期【羊虎蛇猪狗马鸡龙鼠】开猴11×<br>");
-document.writeln("359期【猴龙鸡牛虎羊兔蛇马】开？00√<br>");
+document.writeln("359期【猴龙鸡牛虎羊兔蛇马】开猪20×<br>");
+document.writeln("360期【鸡龙兔猪鼠狗羊蛇牛】开？00√<br>");
 
 
 document.writeln("		<br></font>	");

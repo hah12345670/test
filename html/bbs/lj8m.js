@@ -45,14 +45,17 @@ document.writeln("		");
 document.writeln("");
 document.writeln("		");
 document.writeln("【郭沫若】【三期必中五肖】</font><br>");
-document.writeln("<font style=\"font-size: 14pt; text-decoration: none\"><br>");
+document.writeln("<font style=\"font-size: 11pt; text-decoration: none\"><br>");
 document.writeln("");
 document.writeln("");
 document.writeln("<font color=\"#FF0000\">前面撤掉的资料请到62683.com首页查看</font><br><br>");
 document.writeln("");
 
+
 document.writeln("");
-document.writeln("360-362期必中五肖<b><font size=\"4\" color=\"#008000\">【兔虎猪蛇羊】</font></b>开<font color=\"#0000FF\">000</font>准(中在<b><font color=\"#FF0000\">000</font></b>期)<br><br>");
+document.writeln("361-363期必中五肖<b><font size=\"4\" color=\"#008000\">【蛇马狗猪虎】</font></b>开<font color=\"#0000FF\">000</font>准(中在<b><font color=\"#FF0000\">000</font></b>期)<br><br>");
+document.writeln("");
+document.writeln("360-362期必中五肖<b><font size=\"4\" color=\"#008000\">【兔<span style=\'background-color: #FFFF00\'>虎</span>猪蛇羊】</font></b>开<font color=\"#0000FF\">虎17</font>准(中在<b><font color=\"#FF0000\">360</font></b>期)<br><br>");
 document.writeln("");
 document.writeln("359-361期必中五肖<b><font size=\"4\" color=\"#008000\">【鼠蛇狗龙<span style=\'background-color: #FFFF00\'>猪</span>】</font></b>开<font color=\"#0000FF\">猪20</font>准(中在<b><font color=\"#FF0000\">359</font></b>期)<br><br>");
 document.writeln("");

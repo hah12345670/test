@@ -46,7 +46,8 @@ document.writeln("357期王者六肖【<span style=\'background-color: #FFFF00\'
 document.writeln("358期王者六肖【<span style=\'background-color: #FFFF00\'>猴</span>马蛇狗牛羊】√<br>");
 document.writeln("359期王者六肖【鼠羊兔猴龙狗】×<br>");
 document.writeln("360期王者六肖【狗蛇牛猪鸡兔】×<br>");
-document.writeln("361期王者六肖【猪虎兔龙牛猴】√<br>");
+document.writeln("361期王者六肖【猪虎兔龙<span style=\'background-color: #FFFF00\'>牛</span>猴】√<br>");
+document.writeln("362期王者六肖【鼠羊龙鸡狗牛】√<br>");
 
 document.writeln("		");
 document.writeln("		<br></font>	");
@@ -86,7 +87,8 @@ document.writeln("353-355期￥蛇<span style=\'background-color: #FFFF00\'>牛<
 document.writeln("356-358期￥龙鼠猴马牛虎<span style=\'background-color: #FFFF00\'>兔</span>￥356期√<br>");
 document.writeln("357-359期￥牛虎羊鼠<span style=\'background-color: #FFFF00\'>猪</span>蛇马￥359期√<br>");
 document.writeln("359-361期￥马<span style=\'background-color: #FFFF00\'>虎</span>鸡兔龙牛羊￥360期√<br>");
-document.writeln("361-363期￥龙蛇牛猪鼠猴马￥000期√<br>");
+document.writeln("361-363期￥龙蛇<span style=\'background-color: #FFFF00\'>牛</span>猪鼠猴马￥361期√<br>");
+document.writeln("362-364期￥猪虎猴牛狗蛇龙￥000期√<br>");
 
 
 document.writeln("		<br></font>	");
@@ -119,7 +121,8 @@ document.writeln("358期【<span style=\'background-color: #FFFF00\'>野兽</spa
 
 document.writeln("359期【野兽：龙猴虎鼠】开猪20×<br>");
 document.writeln("360期【家禽：牛马狗猪】开虎17×<br>");
-document.writeln("361期【家禽：鸡猪牛狗】开？00√<br>");
+document.writeln("361期【<span style=\'background-color: #FFFF00\'>家禽</span>：鸡猪<span style=\'background-color: #FFFF00\'>牛</span>狗】开牛30√<br>");
+document.writeln("362期【家禽：牛马羊猪】开？00√<br>");
 
 
 document.writeln("		<br></font>	");
@@ -146,26 +149,8 @@ document.writeln("		");
 document.writeln("		<font face=\'微软雅黑\' style=\"font-size: 14pt\">");
 
 
-document.writeln("344期【龙虎<span style=\'background-color: #FFFF00\'>马</span>兔羊鸡狗牛蛇】开马13√<br>");
-document.writeln("345期【蛇羊马鼠猴虎<span style=\'background-color: #FFFF00\'>鸡</span>龙猪】开鸡46√<br>");
-document.writeln("346期【鸡蛇<span style=\'background-color: #FFFF00\'>牛</span>羊猪狗兔龙猴】开牛18√<br>");
-document.writeln("347期【<span style=\'background-color: #FFFF00\'>蛇</span>兔马牛狗虎羊鼠猴】开蛇02√<br>");
-document.writeln("348期【蛇羊狗鼠兔<span style=\'background-color: #FFFF00\'>猴</span>猪龙马】开猴23√<br>");
-document.writeln("349期【龙马虎兔狗猪鼠猴<span style=\'background-color: #FFFF00\'>羊</span>】开羊48√<br>");
-document.writeln("350期【鼠马蛇<span style=\'background-color: #FFFF00\'>虎</span>羊龙猴兔狗】开虎17√<br>");
-document.writeln("351期【龙猪马虎鼠猴兔<span style=\'background-color: #FFFF00\'>牛</span>蛇】开牛42√<br>");
-
-document.writeln("352期【马虎猴狗鸡牛<span style=\'background-color: #FFFF00\'>兔</span>蛇龙】开兔16√<br>");
-document.writeln("353期【蛇猪虎龙猴马鼠鸡羊】开狗21×<br>");
-document.writeln("354期【蛇猴兔<span style=\'background-color: #FFFF00\'>羊</span>猪狗牛鸡鼠】开羊24√<br>");
-document.writeln("355期【兔猪鼠蛇<span style=\'background-color: #FFFF00\'>牛</span>龙马狗羊】开牛06√<br>");
-
-document.writeln("356期【猪牛狗龙羊鸡猴虎<span style=\'background-color: #FFFF00\'>兔</span>】开兔40√<br>");
-document.writeln("357期【羊龙<span style=\'background-color: #FFFF00\'>狗</span>猪马牛虎猴兔】开狗45√<br>");
-document.writeln("358期【羊虎蛇猪狗马鸡龙鼠】开猴11×<br>");
-document.writeln("359期【猴龙鸡牛虎羊兔蛇马】开猪20×<br>");
-document.writeln("360期【鸡龙兔猪鼠狗羊蛇牛】开虎17×<br>");
-document.writeln("361期【牛龙蛇虎猴羊马狗兔】开？00√<br>");
+document.writeln("361期【<span style=\'background-color: #FFFF00\'>牛</span>龙蛇虎猴羊马狗兔】开牛30√<br>");
+document.writeln("362期【蛇马狗龙牛兔鼠猪鸡】开？00√<br>");
 
 
 

@@ -51,9 +51,12 @@ document.writeln("");
 document.writeln("<font color=\"#FF0000\">前面撤掉的资料请到62683.com首页查看</font><br><br>");
 document.writeln("");
 
+document.writeln("");
+document.writeln("363-365期必中五肖<b><font size=\"4\" color=\"#008000\">【牛兔猴马羊】</font></b>开<font color=\"#0000FF\">000</font>准(中在<b><font color=\"#FF0000\">000</font></b>期)<br><br>");
+document.writeln("");
 
 document.writeln("");
-document.writeln("361-363期必中五肖<b><font size=\"4\" color=\"#008000\">【蛇马狗猪虎】</font></b>开<font color=\"#0000FF\">000</font>准(中在<b><font color=\"#FF0000\">000</font></b>期)<br><br>");
+document.writeln("361-363期必中五肖<b><font size=\"4\" color=\"#008000\">【蛇<span style=\'background-color: #FFFF00\'>马</span>狗猪虎】</font></b>开<font color=\"#0000FF\">马49</font>准(中在<b><font color=\"#FF0000\">362</font></b>期)<br><br>");
 document.writeln("");
 document.writeln("360-362期必中五肖<b><font size=\"4\" color=\"#008000\">【兔<span style=\'background-color: #FFFF00\'>虎</span>猪蛇羊】</font></b>开<font color=\"#0000FF\">虎17</font>准(中在<b><font color=\"#FF0000\">360</font></b>期)<br><br>");
 document.writeln("");
@@ -137,7 +140,7 @@ document.writeln("");
 document.writeln("297-299期必中五肖<b><font size=\"4\" color=\"#008000\">【猪<span style=\"background-color: #FFFF00\">马</span>鸡蛇狗】</font></b>开<font color=\"#0000FF\">马13</font>准(中在<b><font color=\"#FF0000\">297</font></b>期)<br><br>");
 document.writeln("");
 document.writeln("");
-document.writeln("		<br></font>		</font>	");
+document.writeln("		<br></font>		</font></p>	");
 document.writeln("");
 document.writeln("");
 document.writeln("</a>");

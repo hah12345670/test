@@ -29,7 +29,8 @@ document.writeln("");
 
 
 document.writeln("362期单双【<span style=\'background-color: #FFFF00\'>单数</span>+猪蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("363期单双【双数+龙马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("363期单双【双数+龙马】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("364期单双【单数+羊鸡】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -55,7 +56,9 @@ document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
 
-document.writeln("363期家野【野兽+狗马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("364期家野【家禽+蛇虎】<font color=\"#FF0000\">√</font><br>	");
+
+document.writeln("363期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+狗马】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("362期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+鼠猴】<font color=\"#FF0000\">√</font><br>	");
 
@@ -153,7 +156,8 @@ document.writeln("359期天地【地肖+马<span style=\'background-color: #FFFF
 document.writeln("360期天地【天肖+蛇狗】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("361期天地【地肖+马猴】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("362期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+虎蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("363期天地【天肖+羊狗】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("363期天地【天肖+羊狗】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("364期天地【地肖+猴龙】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -178,7 +182,8 @@ document.writeln("360期前后【<span style=\'background-color: #FFFF00\'>前�
 document.writeln("361期前后【后肖+鼠<span style=\'background-color: #FFFF00\'>牛</span>】<font color=\"#FF0000\">√</font><br>	");
 document.writeln("362期前后【前肖+猪<span style=\'background-color: #FFFF00\'>马</span>】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("363期前后【前肖+猪马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("363期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+猪马】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("364期前后【后肖+虎鼠】<font color=\"#FF0000\">√</font><br>	");
 
 
 

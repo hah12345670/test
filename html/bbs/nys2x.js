@@ -8,11 +8,14 @@ document.writeln("");
 document.writeln("<table border=1 width=100% bgcolor=#ffffff><tbody>");
 document.writeln("");
 
+
+
 document.writeln("<tr>");
 document.writeln("<td align=\'center\' height=40 class=\'stylelxz\'><strong>");
-document.writeln("<font size=\"4\" face=\"微软雅黑\">364期绝杀二肖:<font color=\"#FF0000\">【鼠牛】</font>开:？00准</font></strong>");
+document.writeln("<font size=\"4\" face=\"微软雅黑\">365期绝杀二肖:<font color=\"#FF0000\">【虎龙】</font>开:？00准</font></strong>");
 document.writeln("</td>");
 document.writeln("</tr>	");
+
 
 document.writeln("<tr>");
 document.writeln("<td align=\'center\' height=40 class=\'stylelxz\'><strong>");

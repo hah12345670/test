@@ -28,11 +28,7 @@ document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
 
 
-document.writeln("362期单双【<span style=\'background-color: #FFFF00\'>单数</span>+猪蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("363期单双【双数+龙马】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("364期单双【单数+羊鸡】<font color=\"#FF0000\">×</font><br>	");
-
-document.writeln("365期单双【双数+猴龙】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("001期单双【单数+猪蛇】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -56,8 +52,9 @@ document.writeln("<font color=\'#FF0000\' style=\"font-size: 16pt\">【稳中家
 document.writeln("");
 document.writeln("	<span style=\'font-size: 15pt\'>");
 document.writeln("");
+document.writeln("001期家野【家禽+兔虎】<font color=\"#FF0000\">√</font><br>	");
 
-document.writeln("365期家野【野兽+牛猪】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("365期家野【<span style=\'background-color: #FFFF00\'>野兽</span>+牛猪】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("364期家野【<span style=\'background-color: #FFFF00\'>家禽</span>+蛇虎】<font color=\"#FF0000\">√</font><br>	");
 
@@ -140,28 +137,9 @@ document.writeln("");
 document.writeln("	<span style=\'font-size: 13pt\'>");
 
 
-document.writeln("347期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+龙猴】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("348期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇羊】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("349期天地【天肖+蛇<span style=\'background-color: #FFFF00\'>羊</span>】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("350期天地【天肖+羊<span style=\'background-color: #FFFF00\'>虎</span>】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("351期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇狗】<font color=\"#FF0000\">√</font><br>	");
-
-document.writeln("352期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇鸡】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("353期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+兔猴】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("354期天地【<span style=\'background-color: #FFFF00\'>地肖</span>+猴马】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("355期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+蛇虎】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("356期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+虎鸡】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("357期天地【天肖+蛇羊】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("358期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+鸡蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("359期天地【地肖+马<span style=\'background-color: #FFFF00\'>猪</span>】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("360期天地【天肖+蛇狗】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("361期天地【地肖+马猴】<font color=\"#FF0000\">×</font><br>	");
-document.writeln("362期天地【<span style=\'background-color: #FFFF00\'>天肖</span>+虎蛇】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("363期天地【天肖+羊狗】<font color=\"#FF0000\">×</font><br>	");
 document.writeln("364期天地【地肖+猴龙】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("365期天地【天肖+蛇羊】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("365期天地【天肖+蛇羊】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("001期天地【地肖+猴马】<font color=\"#FF0000\">√</font><br>	");
 
 
 
@@ -187,8 +165,9 @@ document.writeln("361期前后【后肖+鼠<span style=\'background-color: #FFFF
 document.writeln("362期前后【前肖+猪<span style=\'background-color: #FFFF00\'>马</span>】<font color=\"#FF0000\">√</font><br>	");
 
 document.writeln("363期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+猪马】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("364期前后【后肖+虎鼠】<font color=\"#FF0000\">√</font><br>	");
-document.writeln("365期前后【前肖+牛猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("364期前后【后肖+虎鼠】<font color=\"#FF0000\">×</font><br>	");
+document.writeln("365期前后【<span style=\'background-color: #FFFF00\'>前肖</span>+牛猴】<font color=\"#FF0000\">√</font><br>	");
+document.writeln("001期前后【后肖+虎兔】<font color=\"#FF0000\">√</font><br>	");
 
 
 

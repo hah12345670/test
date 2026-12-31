@@ -3,6 +3,7 @@ const boxes = document.querySelectorAll('.box');
 const resetBtn = document.getElementById('resetBtn');
 const selectAllBtn = document.getElementById('selectAllBtn');
 const presetButtons = document.querySelectorAll('.preset-btn[data-preset]');
+const displayButtons = document.querySelectorAll('.display-btn[data-display]');
 
 const ALL_DIGITS = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
 const PRESET_RULES = {
@@ -13,10 +14,51 @@ const PRESET_RULES = {
 };
 const SIZE_KEYS = ['big', 'small'];
 const PARITY_KEYS = ['odd', 'even'];
+const BIG_SET = new Set(PRESET_RULES.big);
+const ODD_SET = new Set(PRESET_RULES.odd);
 
 let currentMode = 'ALL';
 let selectedNumbers = new Set();
 let activePresets = new Set(); // 记录当前选中的快捷规则：'big' | 'small' | 'odd' | 'even'
+let currentDisplayMode = null; // null | 'size' | 'parity'
+
+function getDisplayClass(val) {
+	if (!currentDisplayMode || !val || val === '?') return null;
+	if (currentDisplayMode === 'size') {
+		return BIG_SET.has(val) ? 'display-mode-a' : 'display-mode-b';
+	}
+	if (currentDisplayMode === 'parity') {
+		return ODD_SET.has(val) ? 'display-mode-a' : 'display-mode-b';
+	}
+	return null;
+}
+
+function applyDisplayColors() {
+	displayButtons.forEach(btn => {
+		const mode = btn.getAttribute('data-display');
+		btn.classList.toggle('active', mode === currentDisplayMode);
+	});
+
+	boxes.forEach(box => {
+		box.classList.remove('display-mode-a', 'display-mode-b');
+		const cls = getDisplayClass(box.getAttribute('data-val'));
+		if (cls) box.classList.add(cls);
+	});
+
+	buttons.forEach(btn => {
+		btn.classList.remove('display-mode-a', 'display-mode-b');
+		const cls = getDisplayClass(btn.getAttribute('data-num'));
+		if (cls) btn.classList.add(cls);
+	});
+}
+
+function clearDisplayMode() {
+	currentDisplayMode = null;
+	applyDisplayColors();
+	if (typeof updateEmbeddedStats === 'function') {
+		setTimeout(updateEmbeddedStats, 50);
+	}
+}
 
 function getGroupUnion(keys) {
 	const selectedInGroup = keys.filter(k => activePresets.has(k));
@@ -89,6 +131,7 @@ function render() {
 		activePresets.clear();
 	}
 	syncPresetButtons();
+	applyDisplayColors();
 }
 
 function handleNumberClick(num) {
@@ -153,17 +196,33 @@ presetButtons.forEach(btn => {
 	});
 });
 
+displayButtons.forEach(btn => {
+	btn.addEventListener('click', () => {
+		const mode = btn.getAttribute('data-display');
+		currentDisplayMode = currentDisplayMode === mode ? null : mode;
+		applyDisplayColors();
+		if (typeof updateEmbeddedStats === 'function') {
+			setTimeout(updateEmbeddedStats, 50);
+		}
+	});
+});
+
 selectAllBtn.addEventListener('click', () => {
 	currentMode = 'ALL';
 	activePresets.clear();
 	selectedNumbers.clear();
+	currentDisplayMode = null;
 	render();
+	if (typeof updateEmbeddedStats === 'function') {
+		setTimeout(updateEmbeddedStats, 50);
+	}
 });
 
 resetBtn.addEventListener('click', () => {
 	currentMode = 'RESET';
 	activePresets.clear();
 	selectedNumbers.clear();
+	clearDisplayMode();
 	render();
 });
 

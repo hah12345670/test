@@ -52,7 +52,11 @@ document.writeln("<font color=\"#FF0000\">前面撤掉的资料请到62581.com�
 document.writeln("");
 
 document.writeln("");
-document.writeln("365-002期必中五肖<b><font size=\"4\" color=\"#008000\">【兔牛鸡马鼠】</font></b>开<font color=\"#0000FF\">000</font>准(中在<b><font color=\"#FF0000\">000</font></b>期)<br><br>");
+document.writeln("002-004期必中五肖<b><font size=\"4\" color=\"#008000\">【62581.com高手榜查看】</font></b>开<font color=\"#0000FF\">000</font>准(中在<b><font color=\"#FF0000\">000</font></b>期)<br><br>");
+document.writeln("");
+
+document.writeln("");
+document.writeln("365-002期必中五肖<b><font size=\"4\" color=\"#008000\">【兔牛鸡马<span style=\'background-color: #FFFF00\'>鼠</span>】</font></b>开<font color=\"#0000FF\">鼠43</font>准(中在<b><font color=\"#FF0000\">001</font></b>期)<br><br>");
 document.writeln("");
 
 document.writeln("");
